@@ -26,22 +26,22 @@ function UserProfile() {
 	const tabs = [
 		{
 			icon: <Icon icon="solar:user-id-bold" size={24} className="mr-2" />,
-			title: "Profile",
+			title: "个人资料",
 			content: <ProfileTab />,
 		},
 		{
 			icon: <Icon icon="mingcute:profile-fill" size={24} className="mr-2" />,
-			title: "Teams",
+			title: "团队",
 			content: <TeamsTab />,
 		},
 		{
 			icon: <Icon icon="mingcute:profile-fill" size={24} className="mr-2" />,
-			title: "Projects",
+			title: "项目",
 			content: <ProjectsTab />,
 		},
 		{
 			icon: <Icon icon="mingcute:profile-fill" size={24} className="mr-2" />,
-			title: "Connections",
+			title: "联系人",
 			content: <ConnectionsTab />,
 		},
 	];
@@ -61,7 +61,7 @@ function UserProfile() {
 							</Title>
 							<Icon icon="heroicons:check-badge-solid" size={20} color={themeVars.colors.palette.primary.default} />
 						</div>
-						<Text variant="body2">TS FullStack</Text>
+						<Text variant="body2">TS 全栈工程师</Text>
 					</div>
 				</div>
 				<TabsList className="z-5">

@@ -18,17 +18,17 @@ export default function ScrollbarView() {
 				</a>
 			</Button>
 			<div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-				<Card title="Vertical">
+				<Card title="垂直滚动">
 					<CardHeader>
-						<CardTitle>Vertical</CardTitle>
+						<CardTitle>垂直滚动</CardTitle>
 					</CardHeader>
 					<CardContent>
 						<ScrollArea className="h-[420px]">{TEXT}</ScrollArea>
 					</CardContent>
 				</Card>
-				<Card title="Horizontal">
+				<Card title="水平滚动">
 					<CardHeader>
-						<CardTitle>Horizontal</CardTitle>
+						<CardTitle>水平滚动</CardTitle>
 					</CardHeader>
 					<CardContent>
 						<ScrollArea className="w-full pb-2">

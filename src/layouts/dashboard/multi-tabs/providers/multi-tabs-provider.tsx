@@ -18,7 +18,7 @@ export function MultiTabsProvider({ children }: { children: React.ReactNode }) {
 	const [tabs, setTabs] = useState<KeepAliveTab[]>([]);
 	const currentRouteMeta = {
 		key: "/",
-		label: "Home",
+		label: "首页",
 		hideTab: false,
 		children: null,
 		outlet: null,

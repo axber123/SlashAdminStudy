@@ -7,180 +7,180 @@ export default function ToastPage() {
 
 	const handleSubmit = () => {
 		toast.promise(promise, {
-			loading: "Loading...",
+			loading: "加载中...",
 			success: (data: any) => {
-				return `${data.name} toast has been added`;
+				return `${data.name} 提示已添加`;
 			},
-			error: "Error",
+			error: "错误",
 		});
 	};
 	return (
 		<div className=" grid grid-cols-1 md:grid-cols-2 gap-4">
-			<Card title="Simple" className="flex-none text- lg:flex-1 bg-">
+			<Card title="基础" className="flex-none text- lg:flex-1 bg-">
 				<CardHeader>
-					<CardTitle>Simple</CardTitle>
+					<CardTitle>基础</CardTitle>
 				</CardHeader>
 				<CardContent>
 					<div className="flex flex-wrap gap-4">
-						<Button variant="outline" onClick={() => toast("Toast Default", {})}>
-							Default
+						<Button variant="outline" onClick={() => toast("默认提示", {})}>
+							默认
 						</Button>
 						<Button
 							variant="ghost"
 							className="bg-info!"
 							onClick={() =>
-								toast.info("Toast Info", {
-									description: "Toast Description Info asdfdfasdfasdfasdfasdfasdfasdf",
+								toast.info("信息提示", {
+									description: "这里是提示的详细描述信息",
 								})
 							}
 						>
-							Info
+							信息
 						</Button>
-						<Button variant="ghost" className="bg-success!" onClick={() => toast.success("Toast Success")}>
-							Success
+						<Button variant="ghost" className="bg-success!" onClick={() => toast.success("成功提示")}>
+							成功
 						</Button>
-						<Button variant="ghost" className="bg-warning!" onClick={() => toast.warning("Toast Warning")}>
-							Warning
+						<Button variant="ghost" className="bg-warning!" onClick={() => toast.warning("警告提示")}>
+							警告
 						</Button>
-						<Button variant="ghost" className="bg-error!" onClick={() => toast.error("Toast Error")}>
-							Error
+						<Button variant="ghost" className="bg-error!" onClick={() => toast.error("错误提示")}>
+							错误
 						</Button>
 					</div>
 				</CardContent>
 			</Card>
-			<Card title="With Action">
+			<Card title="带操作按钮">
 				<CardHeader>
-					<CardTitle>With Action</CardTitle>
+					<CardTitle>带操作按钮</CardTitle>
 				</CardHeader>
 				<CardContent>
 					<div className="flex flex-wrap gap-4">
 						<Button
 							variant="outline"
 							onClick={() =>
-								toast("Toast Default", {
+								toast("默认提示", {
 									cancel: {
-										label: "Cancel",
+										label: "取消",
 										onClick: () => {},
 									},
 									action: {
-										label: "Action",
+										label: "确认",
 										onClick: () => {},
 									},
 								})
 							}
 						>
-							Default
+							默认
 						</Button>
 						<Button
 							variant="ghost"
 							className="bg-info!"
 							onClick={() =>
-								toast.info("Toast Info", {
+								toast.info("信息提示", {
 									action: {
-										label: "Action",
+										label: "确认",
 										onClick: () => {},
 									},
 									cancel: {
-										label: "Cancel",
+										label: "取消",
 										onClick: () => {},
 									},
 								})
 							}
 						>
-							Info
+							信息
 						</Button>
 						<Button
 							variant="ghost"
 							className="bg-success!"
 							onClick={() =>
-								toast.success("Toast Success", {
+								toast.success("成功提示", {
 									action: {
-										label: "Action",
+										label: "确认",
 										onClick: () => {},
 									},
 									cancel: {
-										label: "Cancel",
+										label: "取消",
 										onClick: () => {},
 									},
 								})
 							}
 						>
-							Success
+							成功
 						</Button>
 						<Button
 							variant="ghost"
 							className="bg-warning!"
 							onClick={() =>
-								toast.warning("Toast Warning", {
+								toast.warning("警告提示", {
 									action: {
-										label: "Action",
+										label: "确认",
 										onClick: () => {},
 									},
 									cancel: {
-										label: "Cancel",
+										label: "取消",
 										onClick: () => {},
 									},
 								})
 							}
 						>
-							Warning
+							警告
 						</Button>
 						<Button
 							variant="ghost"
 							className="bg-error!"
 							onClick={() =>
-								toast.error("Toast Error", {
+								toast.error("错误提示", {
 									action: {
-										label: "Action",
+										label: "确认",
 										onClick: () => {},
 									},
 									cancel: {
-										label: "Cancel",
+										label: "取消",
 										onClick: () => {},
 									},
 								})
 							}
 						>
-							Error
+							错误
 						</Button>
 					</div>
 				</CardContent>
 			</Card>
 
-			<Card title="Position">
+			<Card title="弹出位置">
 				<CardHeader>
-					<CardTitle>Position</CardTitle>
+					<CardTitle>弹出位置</CardTitle>
 				</CardHeader>
 				<CardContent>
 					<div className="flex flex-wrap gap-4">
-						<Button variant="outline" onClick={() => toast.info("Toast Info", { position: "top-left" })}>
-							Top Left
+						<Button variant="outline" onClick={() => toast.info("信息提示", { position: "top-left" })}>
+							左上角
 						</Button>
-						<Button variant="outline" onClick={() => toast.info("Toast Info", { position: "top-center" })}>
-							Top Center
+						<Button variant="outline" onClick={() => toast.info("信息提示", { position: "top-center" })}>
+							顶部居中
 						</Button>
-						<Button variant="outline" onClick={() => toast.info("Toast Info", { position: "top-right" })}>
-							Top Right
+						<Button variant="outline" onClick={() => toast.info("信息提示", { position: "top-right" })}>
+							右上角
 						</Button>
-						<Button variant="outline" onClick={() => toast.info("Toast Info", { position: "bottom-right" })}>
-							Bottom Right
+						<Button variant="outline" onClick={() => toast.info("信息提示", { position: "bottom-right" })}>
+							右下角
 						</Button>
-						<Button variant="outline" onClick={() => toast.info("Toast Info", { position: "bottom-center" })}>
-							Bottom Center
+						<Button variant="outline" onClick={() => toast.info("信息提示", { position: "bottom-center" })}>
+							底部居中
 						</Button>
-						<Button variant="outline" onClick={() => toast.info("Toast Info", { position: "bottom-left" })}>
-							Bottom Left
+						<Button variant="outline" onClick={() => toast.info("信息提示", { position: "bottom-left" })}>
+							左下角
 						</Button>
 					</div>
 				</CardContent>
 			</Card>
-			<Card title="With Promise">
+			<Card title="异步 Promise">
 				<CardHeader>
-					<CardTitle>With Promise</CardTitle>
+					<CardTitle>异步 Promise</CardTitle>
 				</CardHeader>
 				<CardContent>
 					<Button variant="outline" onClick={handleSubmit}>
-						On Submit
+						提交
 					</Button>
 				</CardContent>
 			</Card>

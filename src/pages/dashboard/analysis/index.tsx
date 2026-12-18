@@ -11,9 +11,9 @@ import { useState } from "react";
 
 // ---------------------- 数据区 ----------------------
 const timeOptions = [
-	{ label: "Day", value: "day" },
-	{ label: "Week", value: "week" },
-	{ label: "Month", value: "month" },
+	{ label: "日", value: "day" },
+	{ label: "周", value: "week" },
+	{ label: "月", value: "month" },
 ];
 
 // 所有数据都按 day/week/month 维度组织
@@ -26,11 +26,33 @@ const dashboardData = {
 			avgTimeChange: -0.2,
 			chart: {
 				series: [
-					{ name: "Natural", data: [40000, 60000, 90000, 100000, 80000, 70000, 60000, 50000, 70000, 90000, 80000, 90000] },
-					{ name: "Referral", data: [30000, 40000, 50000, 60000, 50000, 40000, 30000, 40000, 50000, 60000, 50000, 40000] },
-					{ name: "Direct", data: [50000, 60000, 40000, 30000, 40000, 50000, 60000, 70000, 80000, 70000, 60000, 50000] },
+					{
+						name: "自然流量",
+						data: [40000, 60000, 90000, 100000, 80000, 70000, 60000, 50000, 70000, 90000, 80000, 90000],
+					},
+					{
+						name: "推荐流量",
+						data: [30000, 40000, 50000, 60000, 50000, 40000, 30000, 40000, 50000, 60000, 50000, 40000],
+					},
+					{
+						name: "直接访问",
+						data: [50000, 60000, 40000, 30000, 40000, 50000, 60000, 70000, 80000, 70000, 60000, 50000],
+					},
 				],
-				categories: ["01 Jun", "02 Jun", "03 Jun", "04 Jun", "05 Jun", "06 Jun", "07 Jun", "08 Jun", "09 Jun", "10 Jun", "11 Jun", "12 Jun"],
+				categories: [
+					"6月1日",
+					"6月2日",
+					"6月3日",
+					"6月4日",
+					"6月5日",
+					"6月6日",
+					"6月7日",
+					"6月8日",
+					"6月9日",
+					"6月10日",
+					"6月11日",
+					"6月12日",
+				],
 			},
 		},
 		week: {
@@ -40,11 +62,33 @@ const dashboardData = {
 			avgTimeChange: -0.5,
 			chart: {
 				series: [
-					{ name: "Natural", data: [400000, 600000, 900000, 1000000, 800000, 700000, 600000, 500000, 700000, 900000, 800000, 900000] },
-					{ name: "Referral", data: [300000, 400000, 500000, 600000, 500000, 400000, 300000, 400000, 500000, 600000, 500000, 400000] },
-					{ name: "Direct", data: [500000, 600000, 400000, 300000, 400000, 500000, 600000, 700000, 800000, 700000, 600000, 500000] },
+					{
+						name: "自然流量",
+						data: [400000, 600000, 900000, 1000000, 800000, 700000, 600000, 500000, 700000, 900000, 800000, 900000],
+					},
+					{
+						name: "推荐流量",
+						data: [300000, 400000, 500000, 600000, 500000, 400000, 300000, 400000, 500000, 600000, 500000, 400000],
+					},
+					{
+						name: "直接访问",
+						data: [500000, 600000, 400000, 300000, 400000, 500000, 600000, 700000, 800000, 700000, 600000, 500000],
+					},
 				],
-				categories: ["Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6", "Week 7", "Week 8", "Week 9", "Week 10", "Week 11", "Week 12"],
+				categories: [
+					"第1周",
+					"第2周",
+					"第3周",
+					"第4周",
+					"第5周",
+					"第6周",
+					"第7周",
+					"第8周",
+					"第9周",
+					"第10周",
+					"第11周",
+					"第12周",
+				],
 			},
 		},
 		month: {
@@ -54,28 +98,37 @@ const dashboardData = {
 			avgTimeChange: -0.3,
 			chart: {
 				series: [
-					{ name: "Natural", data: [50000, 60000, 65000, 67000, 62000, 64000, 66000, 68000, 69000, 70000, 71000, 72000] },
-					{ name: "Referral", data: [40000, 42000, 43000, 44000, 45000, 46000, 47000, 48000, 49000, 50000, 51000, 52000] },
-					{ name: "Direct", data: [45000, 47000, 48000, 49000, 50000, 51000, 52000, 53000, 54000, 55000, 56000, 57000] },
+					{
+						name: "自然流量",
+						data: [50000, 60000, 65000, 67000, 62000, 64000, 66000, 68000, 69000, 70000, 71000, 72000],
+					},
+					{
+						name: "推荐流量",
+						data: [40000, 42000, 43000, 44000, 45000, 46000, 47000, 48000, 49000, 50000, 51000, 52000],
+					},
+					{
+						name: "直接访问",
+						data: [45000, 47000, 48000, 49000, 50000, 51000, 52000, 53000, 54000, 55000, 56000, 57000],
+					},
 				],
-				categories: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+				categories: ["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"],
 			},
 		},
 	},
 	visitor: {
-		day: { value: 149328, change: 5.2, tip: "vs last day" },
-		week: { value: 749853, change: 8.4, tip: "vs last week" },
-		month: { value: 1749853, change: 12.4, tip: "vs last year" },
+		day: { value: 149328, change: 5.2, tip: "较昨日" },
+		week: { value: 749853, change: 8.4, tip: "较上周" },
+		month: { value: 1749853, change: 12.4, tip: "较去年" },
 	},
 	conversionRate: {
-		day: { value: 6.8, change: -1.8, tip: "vs last day" },
-		week: { value: 7.0, change: 0.2, tip: "vs last week" },
-		month: { value: 7.2, change: 0.8, tip: "vs last year" },
+		day: { value: 6.8, change: -1.8, tip: "较昨日" },
+		week: { value: 7.0, change: 0.2, tip: "较上周" },
+		month: { value: 7.2, change: 0.8, tip: "较去年" },
 	},
 	adCampaign: {
-		day: { value: 17333, change: 2.3, tip: "vs last day" },
-		week: { value: 114987, change: 6.1, tip: "vs last week" },
-		month: { value: 214987, change: 15.6, tip: "vs last year" },
+		day: { value: 17333, change: 2.3, tip: "较昨日" },
+		week: { value: 114987, change: 6.1, tip: "较上周" },
+		month: { value: 214987, change: 15.6, tip: "较去年" },
 	},
 	topPages: {
 		day: [
@@ -105,19 +158,19 @@ const dashboardData = {
 	},
 	sessionDevices: {
 		day: [
-			{ label: "Desktop", value: 42.1, color: "#3b82f6", icon: "mdi:desktop-mac" },
-			{ label: "Mobile", value: 33.7, color: "#f59e42", icon: "mdi:cellphone" },
-			{ label: "Tablet", value: 19.6, color: "#6366f1", icon: "mdi:tablet" },
+			{ label: "桌面端", value: 42.1, color: "#3b82f6", icon: "mdi:desktop-mac" },
+			{ label: "移动端", value: 33.7, color: "#f59e42", icon: "mdi:cellphone" },
+			{ label: "平板", value: 19.6, color: "#6366f1", icon: "mdi:tablet" },
 		],
 		week: [
-			{ label: "Desktop", value: 42.1, color: "#3b82f6", icon: "mdi:desktop-mac" },
-			{ label: "Mobile", value: 33.7, color: "#f59e42", icon: "mdi:cellphone" },
-			{ label: "Tablet", value: 19.6, color: "#6366f1", icon: "mdi:tablet" },
+			{ label: "桌面端", value: 42.1, color: "#3b82f6", icon: "mdi:desktop-mac" },
+			{ label: "移动端", value: 33.7, color: "#f59e42", icon: "mdi:cellphone" },
+			{ label: "平板", value: 19.6, color: "#6366f1", icon: "mdi:tablet" },
 		],
 		month: [
-			{ label: "Desktop", value: 42.1, color: "#3b82f6", icon: "mdi:desktop-mac" },
-			{ label: "Mobile", value: 33.7, color: "#f59e42", icon: "mdi:cellphone" },
-			{ label: "Tablet", value: 19.6, color: "#6366f1", icon: "mdi:tablet" },
+			{ label: "桌面端", value: 42.1, color: "#3b82f6", icon: "mdi:desktop-mac" },
+			{ label: "移动端", value: 33.7, color: "#f59e42", icon: "mdi:cellphone" },
+			{ label: "平板", value: 19.6, color: "#6366f1", icon: "mdi:tablet" },
 		],
 	},
 	topChannels: {
@@ -142,24 +195,24 @@ const dashboardData = {
 	},
 	trafficData: {
 		day: [
-			{ source: "Direct", visits: 1500, unique: 1200, bounce: 40, duration: "00:03:45", progress: 60 },
-			{ source: "Natural", visits: 3000, unique: 2500, bounce: 35, duration: "00:04:20", progress: 75 },
-			{ source: "Referral", visits: 1000, unique: 850, bounce: 45, duration: "00:03:10", progress: 80 },
-			{ source: "Social Media", visits: 2000, unique: 1800, bounce: 50, duration: "00:02:50", progress: 40 },
+			{ source: "直接访问", visits: 1500, unique: 1200, bounce: 40, duration: "00:03:45", progress: 60 },
+			{ source: "自然流量", visits: 3000, unique: 2500, bounce: 35, duration: "00:04:20", progress: 75 },
+			{ source: "推荐流量", visits: 1000, unique: 850, bounce: 45, duration: "00:03:10", progress: 80 },
+			{ source: "社交媒体", visits: 2000, unique: 1800, bounce: 50, duration: "00:02:50", progress: 40 },
 			{ source: "Email Campaign", visits: 800, unique: 700, bounce: 30, duration: "00:05:00", progress: 55 },
 		],
 		week: [
-			{ source: "Direct", visits: 11500, unique: 11200, bounce: 38, duration: "00:03:35", progress: 62 },
-			{ source: "Natural", visits: 23000, unique: 22500, bounce: 33, duration: "00:04:10", progress: 78 },
-			{ source: "Referral", visits: 11000, unique: 9850, bounce: 43, duration: "00:03:00", progress: 82 },
-			{ source: "Social Media", visits: 12000, unique: 11800, bounce: 48, duration: "00:02:40", progress: 45 },
+			{ source: "直接访问", visits: 11500, unique: 11200, bounce: 38, duration: "00:03:35", progress: 62 },
+			{ source: "自然流量", visits: 23000, unique: 22500, bounce: 33, duration: "00:04:10", progress: 78 },
+			{ source: "推荐流量", visits: 11000, unique: 9850, bounce: 43, duration: "00:03:00", progress: 82 },
+			{ source: "社交媒体", visits: 12000, unique: 11800, bounce: 48, duration: "00:02:40", progress: 45 },
 			{ source: "Email Campaign", visits: 3800, unique: 3700, bounce: 28, duration: "00:05:10", progress: 59 },
 		],
 		month: [
-			{ source: "Direct", visits: 31500, unique: 31200, bounce: 36, duration: "00:03:25", progress: 65 },
-			{ source: "Natural", visits: 53000, unique: 52500, bounce: 31, duration: "00:04:00", progress: 80 },
-			{ source: "Referral", visits: 21000, unique: 19850, bounce: 41, duration: "00:02:50", progress: 85 },
-			{ source: "Social Media", visits: 22000, unique: 21800, bounce: 46, duration: "00:02:30", progress: 50 },
+			{ source: "直接访问", visits: 31500, unique: 31200, bounce: 36, duration: "00:03:25", progress: 65 },
+			{ source: "自然流量", visits: 53000, unique: 52500, bounce: 31, duration: "00:04:00", progress: 80 },
+			{ source: "推荐流量", visits: 21000, unique: 19850, bounce: 41, duration: "00:02:50", progress: 85 },
+			{ source: "社交媒体", visits: 22000, unique: 21800, bounce: 46, duration: "00:02:30", progress: 50 },
 			{ source: "Email Campaign", visits: 7800, unique: 7700, bounce: 26, duration: "00:05:20", progress: 63 },
 		],
 	},
@@ -221,15 +274,15 @@ export default function Analysis() {
 			<div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 border-none shadow-none">
 				<div>
 					<Title as="h4" className="text-xl mb-1">
-						Analysis overview
+						分析概览
 					</Title>
 					<Text variant="body2" className="text-muted-foreground">
-						Explore the metrics to understand trends and drive.
+						查看各项指标，洞察趋势并驱动增长。
 					</Text>
 				</div>
 				<div className="flex items-center gap-2">
 					<Text variant="body2" className="text-muted-foreground">
-						Show by:
+						统计维度：
 					</Text>
 					<Select value={timeType} onValueChange={(v) => setTimeType(v as any)}>
 						<SelectTrigger className="w-32 h-9">
@@ -252,7 +305,7 @@ export default function Analysis() {
 					<CardHeader className="flex flex-row items-center justify-between pb-2">
 						<CardTitle>
 							<Title as="h3" className="text-lg">
-								Web analytic
+								网站分析
 							</Title>
 						</CardTitle>
 					</CardHeader>
@@ -260,7 +313,7 @@ export default function Analysis() {
 						<div className="flex flex-wrap gap-6 items-center">
 							<div>
 								<Text variant="subTitle2" className="text-muted-foreground">
-									Page views
+									页面浏览量
 								</Text>
 								<div className="flex items-end gap-2">
 									<Title as="h3" className="text-2xl">
@@ -271,7 +324,7 @@ export default function Analysis() {
 							</div>
 							<div>
 								<Text variant="subTitle2" className="text-muted-foreground">
-									Avg. Time on page
+									平均停留时长
 								</Text>
 								<div className="flex items-end gap-2">
 									<Title as="h3" className="text-2xl">
@@ -293,7 +346,7 @@ export default function Analysis() {
 						<Card className="flex-1">
 							<CardHeader className="flex flex-row items-center justify-between pb-2">
 								<CardTitle>
-									<Text variant="subTitle2">Visitor</Text>
+									<Text variant="subTitle2">访客数</Text>
 								</CardTitle>
 								<CardAction className="rounded-full bg-orange-200 p-2 w-10 h-10 flex items-center justify-center">
 									<Icon icon="mdi:users" size={20} color="black" />
@@ -314,7 +367,7 @@ export default function Analysis() {
 						<Card className="flex-1">
 							<CardHeader className="flex flex-row items-center justify-between pb-2">
 								<CardTitle>
-									<Text variant="subTitle2">Conversion rate</Text>
+									<Text variant="subTitle2">转化率</Text>
 								</CardTitle>
 								<CardAction className="rounded-full bg-emerald-200 p-2 w-10 h-10 flex items-center justify-center">
 									<Icon icon="ph:seal-percent-fill" size={20} color="black" />
@@ -335,7 +388,7 @@ export default function Analysis() {
 						<Card className="flex-1">
 							<CardHeader className="flex flex-row items-center justify-between pb-2">
 								<CardTitle>
-									<Text variant="subTitle2">Ad campaign clicks</Text>
+									<Text variant="subTitle2">广告点击量</Text>
 								</CardTitle>
 								<CardAction className="rounded-full bg-purple-200 p-2 w-10 h-10 flex items-center justify-center">
 									<Icon icon="heroicons-solid:cursor-click" size={20} color="black" />
@@ -358,18 +411,18 @@ export default function Analysis() {
 			</div>
 
 			<div className="grid grid-cols-12 gap-4">
-				{/* Top pages */}
+				{/* 热门页面 */}
 				<Card className="col-span-12 md:col-span-6 xl:col-span-4">
 					<CardHeader className="flex flex-row items-center justify-between pb-2">
 						<CardTitle>
 							<Title as="h3" className="text-lg">
-								Top pages
+								热门页面
 							</Title>
 						</CardTitle>
 						<CardAction>
 							<Button size="sm" variant="outline">
 								<Icon icon="mdi:download" className="mr-1" />
-								Export data
+								导出数据
 							</Button>
 						</CardAction>
 					</CardHeader>
@@ -378,9 +431,9 @@ export default function Analysis() {
 							<table className="w-full text-sm">
 								<thead>
 									<tr>
-										<th className="text-left py-1">PAGE URL</th>
-										<th className="text-right py-1">VIEWS</th>
-										<th className="text-right py-1">UNIQUE VISITORS</th>
+										<th className="text-left py-1">页面地址</th>
+										<th className="text-right py-1">浏览量</th>
+										<th className="text-right py-1">独立访客</th>
 									</tr>
 								</thead>
 								<tbody>
@@ -405,19 +458,24 @@ export default function Analysis() {
 					</CardContent>
 				</Card>
 
-				{/* Session devices 饼图 */}
+				{/* 会话设备分布 饼图 */}
 				<Card className="col-span-12 md:col-span-6 xl:col-span-4">
 					<CardHeader className="flex flex-row items-center justify-between pb-2">
 						<CardTitle>
 							<Title as="h3" className="text-lg">
-								Session devices
+								会话设备分布
 							</Title>
 						</CardTitle>
 					</CardHeader>
 					<CardContent>
 						<div className="flex flex-col items-center gap-2">
 							<div className="w-full max-w-[180px]">
-								<Chart type="donut" height={320} options={deviceChartOptions} series={sessionDevices.map((d) => d.value)} />
+								<Chart
+									type="donut"
+									height={320}
+									options={deviceChartOptions}
+									series={sessionDevices.map((d) => d.value)}
+								/>
 							</div>
 							<div className="flex justify-center gap-4 mt-2">
 								{sessionDevices.map((d) => (
@@ -434,18 +492,18 @@ export default function Analysis() {
 					</CardContent>
 				</Card>
 
-				{/* Top channel */}
+				{/* 热门渠道 */}
 				<Card className="col-span-12 xl:col-span-4">
 					<CardHeader className="flex flex-row items-center justify-between pb-2">
 						<CardTitle>
 							<Title as="h3" className="text-lg">
-								Top channel
+								热门渠道
 							</Title>
 						</CardTitle>
 						<CardAction>
 							<Button size="sm" variant="outline">
 								<Icon icon="mdi:download" className="mr-1" />
-								Export data
+								导出数据
 							</Button>
 						</CardAction>
 					</CardHeader>
@@ -457,16 +515,16 @@ export default function Analysis() {
 							<div className="flex items-center gap-2">
 								<Trend value={2.6} />
 								<Text variant="caption" className="text-muted-foreground">
-									vs last month
+									较上月
 								</Text>
 							</div>
 						</div>
 						<table className="w-full text-sm">
 							<thead>
 								<tr>
-									<th className="text-left py-1">CHANNEL</th>
-									<th className="text-right py-1">PERCENTAGE</th>
-									<th className="text-right py-1">TOTAL</th>
+									<th className="text-left py-1">渠道</th>
+									<th className="text-right py-1">占比</th>
+									<th className="text-right py-1">总计</th>
 								</tr>
 							</thead>
 							<tbody>
@@ -485,18 +543,18 @@ export default function Analysis() {
 					</CardContent>
 				</Card>
 
-				{/* Traffic data 表格 */}
+				{/* 流量数据 表格 */}
 				<Card className="col-span-12">
 					<CardHeader className="flex flex-row items-center justify-between pb-2">
 						<CardTitle>
 							<Title as="h3" className="text-lg">
-								Traffic data
+								流量数据
 							</Title>
 						</CardTitle>
 						<CardAction>
 							<Button size="sm" variant="outline">
 								<Icon icon="mdi:download" className="mr-1" />
-								Export data
+								导出数据
 							</Button>
 						</CardAction>
 					</CardHeader>
@@ -505,12 +563,12 @@ export default function Analysis() {
 							<table className="w-full text-sm">
 								<thead>
 									<tr>
-										<th className="text-left p-2">SOURCE</th>
-										<th className="text-right p-2">VISITS</th>
-										<th className="text-right p-2">UNIQUE VISITORS</th>
-										<th className="text-right p-2">BOUNCE RATE</th>
-										<th className="text-right p-2">AVG. SESSION DURATION</th>
-										<th className="text-left p-2">PROGRESS TO GOAL (%)</th>
+										<th className="text-left p-2">来源</th>
+										<th className="text-right p-2">访问量</th>
+										<th className="text-right p-2">独立访客</th>
+										<th className="text-right p-2">跳出率</th>
+										<th className="text-right p-2">平均会话时长</th>
+										<th className="text-left p-2">目标完成度(%)</th>
 									</tr>
 								</thead>
 								<tbody>

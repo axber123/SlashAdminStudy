@@ -14,10 +14,10 @@ export default function TokenExpired() {
 		<Card>
 			<CardContent className="grid grid-cols-1 gap-4 lg:grid-cols-2">
 				<div>
-					<p>Clicking a button to simulate a token expiration scenario.</p>
+					<p>点击下方按钮，模拟登录凭证（Token）过期的场景。</p>
 				</div>
 				<div>
-					<Button onClick={mockTokenExpired}>Simulate Token Expired</Button>
+					<Button onClick={mockTokenExpired}>模拟 Token 过期</Button>
 				</div>
 			</CardContent>
 		</Card>

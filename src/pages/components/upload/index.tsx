@@ -17,16 +17,16 @@ export default function UploadPage() {
 	const boxPlaceHolder = (
 		<div className="flex flex-col">
 			<Icon icon="eva:cloud-upload-fill" size={40} />
-			<span className="text-sm text-gray-500">Upload File</span>
+			<span className="text-sm text-gray-500">上传文件</span>
 		</div>
 	);
 	const UploadFileTab = (
 		<div className="flex flex-col gap-4">
-			<Card title="Upload Multi File" className="w-full">
+			<Card title="上传多个文件" className="w-full">
 				<CardHeader>
 					<CardTitle>
 						<div className="flex items-center gap-2">
-							<span>Upload Multi File</span>
+							<span>上传多个文件</span>
 							{ThumbnailSwitch}
 						</div>
 					</CardTitle>
@@ -35,11 +35,11 @@ export default function UploadPage() {
 					<Upload thumbnail={thumbnail} name="multi" />
 				</CardContent>
 			</Card>
-			<Card title="Upload Single File">
+			<Card title="上传单个文件">
 				<CardHeader>
 					<CardTitle>
 						<div className="flex items-center gap-2">
-							<span>Upload Single File</span>
+							<span>上传单个文件</span>
 							{ThumbnailSwitch}
 						</div>
 					</CardTitle>
@@ -51,11 +51,11 @@ export default function UploadPage() {
 		</div>
 	);
 	const UploadAvatarTab = (
-		<Card title="Upload Avatar">
+		<Card title="上传头像">
 			<CardHeader>
 				<CardTitle>
 					<div className="flex items-center gap-2">
-						<span>Upload Avatar</span>
+						<span>上传头像</span>
 						{ThumbnailSwitch}
 					</div>
 				</CardTitle>
@@ -79,9 +79,9 @@ export default function UploadPage() {
 	return (
 		<Tabs defaultValue="upload--file" className="w-full">
 			<TabsList>
-				<TabsTrigger value="upload--file">Upload Single File</TabsTrigger>
-				<TabsTrigger value="upload-avatar">Upload Avatar</TabsTrigger>
-				<TabsTrigger value="upload-box">Upload Box</TabsTrigger>
+				<TabsTrigger value="upload--file">上传单个文件</TabsTrigger>
+				<TabsTrigger value="upload-avatar">上传头像</TabsTrigger>
+				<TabsTrigger value="upload-box">上传框</TabsTrigger>
 			</TabsList>
 			<TabsContent value="upload--file">{UploadFileTab}</TabsContent>
 			<TabsContent value="upload-avatar">{UploadAvatarTab}</TabsContent>

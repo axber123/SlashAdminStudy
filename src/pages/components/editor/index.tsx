@@ -14,18 +14,18 @@ export default function EditorPage() {
 					https://github.com/zenoamaro/react-quill
 				</a>
 			</Button>
-			<Card title="Editor Simple">
+			<Card title="简易编辑器">
 				<CardHeader>
-					<CardTitle>Editor Simple</CardTitle>
+					<CardTitle>简易编辑器</CardTitle>
 				</CardHeader>
 				<CardContent>
 					<Editor id="sample-editor" sample value={quillSimple} onChange={setQuillSimple} />
 				</CardContent>
 			</Card>
 			<div className="h-10" />
-			<Card title="Editor Full">
+			<Card title="完整编辑器">
 				<CardHeader>
-					<CardTitle>Editor Full</CardTitle>
+					<CardTitle>完整编辑器</CardTitle>
 				</CardHeader>
 				<CardContent>
 					<Editor id="full-editor" value={quillFull} onChange={setQuillFull} />

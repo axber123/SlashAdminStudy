@@ -60,7 +60,7 @@ export function RoleModal({ title, show, formValue, onOk, onCancel }: RoleModalP
 							name="name"
 							render={({ field }) => (
 								<FormItem className="grid grid-cols-4 items-center gap-4">
-									<FormLabel className="text-right">Name</FormLabel>
+									<FormLabel className="text-right">名称</FormLabel>
 									<div className="col-span-3">
 										<FormControl>
 											<Input {...field} />
@@ -75,7 +75,7 @@ export function RoleModal({ title, show, formValue, onOk, onCancel }: RoleModalP
 							name="code"
 							render={({ field }) => (
 								<FormItem className="grid grid-cols-4 items-center gap-4">
-									<FormLabel className="text-right">Label</FormLabel>
+									<FormLabel className="text-right">标识</FormLabel>
 									<div className="col-span-3">
 										<FormControl>
 											<Input {...field} />
@@ -90,7 +90,7 @@ export function RoleModal({ title, show, formValue, onOk, onCancel }: RoleModalP
 							name="order"
 							render={({ field }) => (
 								<FormItem className="grid grid-cols-4 items-center gap-4">
-									<FormLabel className="text-right">Order</FormLabel>
+									<FormLabel className="text-right">排序</FormLabel>
 									<div className="col-span-3">
 										<FormControl>
 											<Input type="number" {...field} />
@@ -105,17 +105,20 @@ export function RoleModal({ title, show, formValue, onOk, onCancel }: RoleModalP
 							name="status"
 							render={({ field }) => (
 								<FormItem className="grid grid-cols-4 items-center gap-4">
-									<FormLabel className="text-right">Status</FormLabel>
+									<FormLabel className="text-right">状态</FormLabel>
 									<div className="col-span-3">
 										<FormControl>
-											<RadioGroup onValueChange={(value) => field.onChange(Number(value))} defaultValue={String(field.value)}>
+											<RadioGroup
+												onValueChange={(value) => field.onChange(Number(value))}
+												defaultValue={String(field.value)}
+											>
 												<div className="flex items-center space-x-2">
 													<RadioGroupItem value={String(BasicStatus.ENABLE)} id="r1" />
-													<Label htmlFor="r1">Enable</Label>
+													<Label htmlFor="r1">启用</Label>
 												</div>
 												<div className="flex items-center space-x-2">
 													<RadioGroupItem value={String(BasicStatus.DISABLE)} id="r2" />
-													<Label htmlFor="r2">Disable</Label>
+													<Label htmlFor="r2">禁用</Label>
 												</div>
 											</RadioGroup>
 										</FormControl>
@@ -129,7 +132,7 @@ export function RoleModal({ title, show, formValue, onOk, onCancel }: RoleModalP
 							name="desc"
 							render={({ field }) => (
 								<FormItem className="grid grid-cols-4 items-center gap-4">
-									<FormLabel className="text-right">Desc</FormLabel>
+									<FormLabel className="text-right">描述</FormLabel>
 									<div className="col-span-3">
 										<FormControl>
 											<Textarea {...field} />
@@ -144,7 +147,7 @@ export function RoleModal({ title, show, formValue, onOk, onCancel }: RoleModalP
 							name="permission"
 							render={() => (
 								<FormItem className="grid grid-cols-4 items-center gap-4">
-									<FormLabel className="text-right">Permission</FormLabel>
+									<FormLabel className="text-right">权限</FormLabel>
 									<div className="col-span-3">
 										<FormControl>
 											<Tree
@@ -167,14 +170,14 @@ export function RoleModal({ title, show, formValue, onOk, onCancel }: RoleModalP
 				</Form>
 				<DialogFooter>
 					<Button variant="outline" onClick={onCancel}>
-						Cancel
+						取消
 					</Button>
 					<Button
 						onClick={() => {
 							form.handleSubmit(onOk)();
 						}}
 					>
-						Save
+						保存
 					</Button>
 				</DialogFooter>
 			</DialogContent>

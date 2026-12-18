@@ -18,7 +18,7 @@ import BannerCard from "./banner-card";
 const quickStats = [
 	{
 		icon: "solar:wallet-outline",
-		label: "All Earnings",
+		label: "总收益",
 		value: "$3,020",
 		percent: 30.6,
 		color: "#3b82f6",
@@ -26,7 +26,7 @@ const quickStats = [
 	},
 	{
 		icon: "solar:graph-outline",
-		label: "Page Views",
+		label: "页面浏览量",
 		value: "290K+",
 		percent: 30.6,
 		color: "#f59e42",
@@ -34,7 +34,7 @@ const quickStats = [
 	},
 	{
 		icon: "solar:checklist-outline",
-		label: "Total Task",
+		label: "任务总数",
 		value: "839",
 		percent: 0,
 		color: "#10b981",
@@ -42,7 +42,7 @@ const quickStats = [
 	},
 	{
 		icon: "solar:download-outline",
-		label: "Download",
+		label: "下载量",
 		value: "2,067",
 		percent: -30.6,
 		color: "#ef4444",
@@ -53,19 +53,19 @@ const quickStats = [
 const monthlyRevenue = {
 	series: [
 		{
-			name: "Revenue",
+			name: "收入",
 			data: [30, 40, 35, 50, 49, 70, 91, 60, 50, 55, 60, 65],
 		},
 	],
-	categories: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+	categories: ["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"],
 	percent: 5.44,
 };
 
 const projectTasks = [
-	{ label: "Horizontal Layout", color: "#3b82f6" },
-	{ label: "Invoice Generator", color: "#f59e42" },
-	{ label: "Package Upgrades", color: "#fbbf24" },
-	{ label: "Figma Auto Layout", color: "#10b981" },
+	{ label: "横向布局", color: "#3b82f6" },
+	{ label: "发票生成器", color: "#f59e42" },
+	{ label: "套餐升级", color: "#fbbf24" },
+	{ label: "Figma 自动布局", color: "#10b981" },
 ];
 
 const projectUsers = [
@@ -76,25 +76,53 @@ const projectUsers = [
 	{ avatar: avatar5, name: "Kamil" },
 ];
 const transactions = [
-	{ icon: "mdi:spotify", name: "Spotify Music", id: "#T11032", amount: 10000, time: "06:30 pm", status: "up" },
-	{ icon: "mdi:medium", name: "Medium", id: "#T11032", amount: -26, time: "08:30 pm", status: "down" },
-	{ icon: "mdi:uber", name: "Uber", id: "#T11032", amount: 210000, time: "08:40 pm", status: "up" },
-	{ icon: "mdi:taxi", name: "Ola Cabs", id: "#T11032", amount: 210000, time: "07:40 pm", status: "up" },
+	{
+		icon: "mdi:spotify",
+		name: "Spotify Music",
+		id: "#T11032",
+		amount: 10000,
+		time: "06:30 pm",
+		status: "up",
+	},
+	{
+		icon: "mdi:medium",
+		name: "Medium",
+		id: "#T11032",
+		amount: -26,
+		time: "08:30 pm",
+		status: "down",
+	},
+	{
+		icon: "mdi:uber",
+		name: "Uber",
+		id: "#T11032",
+		amount: 210000,
+		time: "08:40 pm",
+		status: "up",
+	},
+	{
+		icon: "mdi:taxi",
+		name: "Ola Cabs",
+		id: "#T11032",
+		amount: 210000,
+		time: "07:40 pm",
+		status: "up",
+	},
 ];
 
 const totalIncome = {
 	series: [44, 55, 41, 17],
-	labels: ["Income", "Download", "Rent", "Views"],
+	labels: ["收入", "下载", "租金", "浏览量"],
 	details: [
-		{ label: "Income", value: 23876 },
-		{ label: "Download", value: 23876 },
-		{ label: "Rent", value: 23876 },
-		{ label: "Views", value: 23876 },
+		{ label: "收入", value: 23876 },
+		{ label: "下载", value: 23876 },
+		{ label: "租金", value: 23876 },
+		{ label: "浏览量", value: 23876 },
 	],
 };
 
 export default function Workbench() {
-	const [activeTab, setActiveTab] = useState("All Transaction");
+	const [activeTab, setActiveTab] = useState("全部交易");
 	const chartOptions = useChart({
 		xaxis: { categories: monthlyRevenue.categories },
 		chart: { toolbar: { show: false } },
@@ -141,7 +169,7 @@ export default function Workbench() {
 									) : stat.percent < 0 ? (
 										<Icon icon="mdi:arrow-down" size={16} />
 									) : null}
-									{stat.percent !== 0 ? `${Math.abs(stat.percent)}%` : stat.label === "Total Task" ? "New" : null}
+									{stat.percent !== 0 ? `${Math.abs(stat.percent)}%` : stat.label === "任务总数" ? "新增" : null}
 								</span>
 							</div>
 							<div className="w-full h-10 mt-2">
@@ -169,7 +197,7 @@ export default function Workbench() {
 					<CardContent className="p-6">
 						<div className="flex items-center justify-between mb-2">
 							<Text variant="body2" className="font-semibold">
-								Monthly Revenue
+								月度收入
 							</Text>
 							<span className="flex items-center gap-1 text-green-500 font-bold text-sm">
 								<Icon icon="mdi:arrow-up" size={16} />
@@ -184,7 +212,7 @@ export default function Workbench() {
 						Project - {GLOBAL_CONFIG.appName}
 					</Text>
 					<div className="flex items-center justify-between mb-2">
-						<Text variant="body2">Release v1.2.0</Text>
+						<Text variant="body2">版本 v1.2.0</Text>
 						<span className="text-xs font-bold text-blue-500">70%</span>
 					</div>
 					<Progress value={70} />
@@ -197,7 +225,7 @@ export default function Workbench() {
 						))}
 					</ul>
 					<Button className="w-full mt-auto" size="sm">
-						<Icon icon="mdi:plus" size={18} /> Add task
+						<Icon icon="mdi:plus" size={18} /> 添加任务
 					</Button>
 				</Card>
 			</div>
@@ -206,24 +234,24 @@ export default function Workbench() {
 			<div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
 				<Card className="lg:col-span-2 flex flex-col gap-4 p-6">
 					<Text variant="body2" className="font-semibold mb-2">
-						Project overview
+						项目概览
 					</Text>
 					<div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
 						<div>
-							<Text variant="body2">Total Tasks</Text>
+							<Text variant="body2">任务总数</Text>
 							<Title as="h3" className="text-xl font-bold">
 								34,686
 							</Title>
 						</div>
 						<div>
-							<Text variant="body2">Pending Tasks</Text>
+							<Text variant="body2">待处理任务</Text>
 							<Title as="h3" className="text-xl font-bold">
 								3,786
 							</Title>
 						</div>
 						<div className="flex-1 flex items-center justify-end">
 							<Button className="w-48" size="sm" variant="default">
-								<Icon icon="mdi:plus" size={18} /> Add project
+								<Icon icon="mdi:plus" size={18} /> 添加项目
 							</Button>
 						</div>
 					</div>
@@ -264,10 +292,10 @@ export default function Workbench() {
 				<Card className="lg:col-span-2 flex flex-col p-6">
 					<div className="flex items-center gap-4 mb-4">
 						<Text variant="body2" className="font-semibold">
-							Transactions
+							交易记录
 						</Text>
 						<div className="flex gap-2">
-							{["All Transaction", "Success", "Pending"].map((tab) => (
+							{["全部交易", "成功", "待处理"].map((tab) => (
 								<Button
 									key={tab}
 									size="sm"
@@ -313,14 +341,14 @@ export default function Workbench() {
 					</div>
 					<div className="flex items-center justify-between mt-4 gap-2">
 						<Button variant="outline" className="flex-1">
-							View all
+							查看全部
 						</Button>
-						<Button className="flex-1">Create new</Button>
+						<Button className="flex-1">新建</Button>
 					</div>
 				</Card>
 				<Card className="flex flex-col p-6">
 					<Text variant="body2" className="font-semibold  mb-2">
-						Total Income
+						总收入
 					</Text>
 					<div className="flex-1 flex flex-col items-center justify-center">
 						<Chart type="donut" height={180} options={donutOptions} series={totalIncome.series} />
@@ -330,7 +358,9 @@ export default function Workbench() {
 									<div className="flex items-center gap-2">
 										<span
 											className={"inline-block w-3 h-3 rounded-full"}
-											style={{ background: ["#3b82f6", "#f59e42", "#10b981", "#6366f1"][i] }}
+											style={{
+												background: ["#3b82f6", "#f59e42", "#10b981", "#6366f1"][i],
+											}}
 										/>
 										<Text variant="body2">{item.label}</Text>
 									</div>

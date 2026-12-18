@@ -1,11 +1,6 @@
 import { faker } from "@faker-js/faker";
 
-import {
-	type DndDataType,
-	type TaskComment,
-	TaskPriority,
-	TaskTag,
-} from "./types";
+import { type DndDataType, type TaskComment, TaskPriority, TaskTag } from "./types";
 
 const fakeComment = (count: number): TaskComment[] => {
 	const result = [];
@@ -125,17 +120,17 @@ export const initialData: DndDataType = {
 	columns: {
 		"column-1": {
 			id: "column-1",
-			title: "To do",
+			title: "待办",
 			taskIds: ["task-1", "task-2", "task-3"],
 		},
 		"column-2": {
 			id: "column-2",
-			title: "In progress",
+			title: "进行中",
 			taskIds: ["task-4", "task-5"],
 		},
 		"column-3": {
 			id: "column-3",
-			title: "Done",
+			title: "已完成",
 			taskIds: ["task-6"],
 		},
 	},

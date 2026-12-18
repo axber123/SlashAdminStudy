@@ -12,7 +12,7 @@ export default function UserDetail() {
 	return (
 		<Card>
 			<CardContent>
-				<p>This is the detail page of {user?.username}</p>
+				<p>这是{user?.username}的详情页</p>
 			</CardContent>
 		</Card>
 	);

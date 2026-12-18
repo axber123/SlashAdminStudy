@@ -13,9 +13,9 @@ export default function ProjectsTab() {
 	const items = [
 		{
 			icon: <Icon icon="logos:react" size={40} />,
-			name: "Admin Template",
+			name: "后台管理模板",
 			client: faker.person.fullName(),
-			desc: "Time is our most valuable asset, that is why we want to help you save it by creating…",
+			desc: "时间是我们最宝贵的资产，因此我们希望通过创建……来帮你节省时间。",
 			members: fakeAvatars(5),
 			startDate: dayjs(faker.date.past({ years: 1 })),
 			deadline: dayjs(faker.date.future({ years: 1 })),
@@ -26,8 +26,8 @@ export default function ProjectsTab() {
 		},
 		{
 			icon: <Icon icon="logos:vue" size={40} />,
-			name: "App Design",
-			desc: "App design combines the user interface (UI) and user experience (UX).  ",
+			name: "应用设计",
+			desc: "应用设计融合了用户界面（UI）与用户体验（UX）。",
 			client: faker.person.fullName(),
 			members: fakeAvatars(7),
 			startDate: dayjs(faker.date.past({ years: 1 })),
@@ -39,8 +39,8 @@ export default function ProjectsTab() {
 		},
 		{
 			icon: <Icon icon="logos:figma" size={40} />,
-			name: "Figma Dashboard",
-			desc: "Use this template to organize your design project. Some of the key features are… ",
+			name: "Figma 仪表盘",
+			desc: "使用此模板来组织你的设计项目，核心特性包括……",
 			client: faker.person.fullName(),
 			members: fakeAvatars(3),
 			startDate: dayjs(faker.date.past({ years: 1 })),
@@ -52,8 +52,8 @@ export default function ProjectsTab() {
 		},
 		{
 			icon: <Icon icon="logos:html-5" size={40} />,
-			name: "Create Website",
-			desc: "Your domain name should reflect your products or services so that your...  ",
+			name: "企业官网建设",
+			desc: "你的域名应当体现你的产品或服务，这样你的……",
 			client: faker.person.fullName(),
 			members: fakeAvatars(11),
 			startDate: dayjs(faker.date.past({ years: 1 })),
@@ -65,8 +65,8 @@ export default function ProjectsTab() {
 		},
 		{
 			icon: <Icon icon="logos:adobe-xd" size={40} />,
-			name: "Logo Design",
-			desc: "Premium logo designs created by top logo designers. Create the branding of business.  ",
+			name: "Logo 设计",
+			desc: "由顶尖 Logo 设计师打造的高品质 Logo 方案，为业务建立品牌形象。",
 			client: faker.person.fullName(),
 			members: fakeAvatars(5),
 			startDate: dayjs(faker.date.past({ years: 1 })),
@@ -90,7 +90,7 @@ export default function ProjectsTab() {
 									{item.name}
 								</Text>
 								<Text variant="caption" className="ml-4">
-									Client: {item.client}
+									客户：{item.client}
 								</Text>
 							</div>
 
@@ -104,14 +104,14 @@ export default function ProjectsTab() {
 						<main className="mt-4 w-full">
 							<div className="my-2 flex justify-between">
 								<Text variant="body1">
-									Start Date:
+									开始日期：
 									<Text variant="caption" className="ml-2">
 										{item.startDate.format("DD/MM/YYYY")}
 									</Text>
 								</Text>
 
 								<Text variant="body1">
-									Deadline:
+									截止日期：
 									<Text variant="caption" className="ml-2">
 										{item.deadline.format("DD/MM/YYYY")}
 									</Text>
@@ -123,13 +123,13 @@ export default function ProjectsTab() {
 						<footer className="flex w-full  flex-col items-center">
 							<div className="mb-4 flex w-full justify-between">
 								<span>
-									<Text variant="body1">All Hours:</Text>
+									<Text variant="body1">总工时：</Text>
 									<Text variant="caption" className="ml-2">
 										{item.allHours}
 									</Text>
 								</span>
 
-								<Badge variant="warning">{item.deadline.diff(dayjs(), "day")} days left</Badge>
+								<Badge variant="warning">{item.deadline.diff(dayjs(), "day")} 天后截止</Badge>
 							</div>
 							<div className="flex w-full ">
 								<AvatarGroup max={{ count: 3 }} size="small">

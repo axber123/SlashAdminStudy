@@ -9,7 +9,7 @@ export default function ChartRadial() {
 				enabled: true,
 			},
 		},
-		labels: ["Apples", "Oranges"],
+		labels: ["苹果", "橙子"],
 		legend: {
 			floating: true,
 			position: "bottom",

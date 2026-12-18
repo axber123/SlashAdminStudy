@@ -13,12 +13,12 @@ export default function Toolbar({ isText, isMulti, onChangeText, onChangeMulti, 
 		<div className="mb-4 flex items-center justify-between">
 			<div>
 				<Switch checked={isText} onCheckedChange={onChangeText} />
-				<span className="ml-2">Text Object</span>
+				<span className="ml-2">文本对象</span>
 			</div>
 			{isText ? null : (
 				<div className="mr-4">
 					<Switch checked={isMulti} onCheckedChange={onChangeMulti} />
-					<span className="ml-2">Multi Item</span>
+					<span className="ml-2">多元素</span>
 				</div>
 			)}
 			<Icon icon="material-symbols:refresh" className="cursor-pointer" size={24} onClick={onRefresh} />

@@ -42,7 +42,7 @@ export function UploadAvatar({ helperText, defaultAvatar = "", ...other }: Props
 			className="absolute z-10 flex h-full w-full flex-col items-center justify-center"
 		>
 			<Icon icon="solar:camera-add-bold" size={32} />
-			<div className="mt-1 text-xs">Upload Photo</div>
+			<div className="mt-1 text-xs">上传照片</div>
 		</div>
 	);
 
@@ -59,8 +59,8 @@ export function UploadAvatar({ helperText, defaultAvatar = "", ...other }: Props
 
 	const defaultHelperText = (
 		<Text variant="caption" color="secondary">
-			Allowed *.jpeg, *.jpg, *.png, *.gif
-			<br /> max size of {fBytes(3145728)}
+			支持 *.jpeg、*.jpg、*.png、*.gif 格式
+			<br /> 最大不超过 {fBytes(3145728)}
 		</Text>
 	);
 	const renderHelpText = <div className="text-center">{helperText || defaultHelperText}</div>;

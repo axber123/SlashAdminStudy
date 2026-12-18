@@ -27,17 +27,17 @@ export default function MultiLanguagePage() {
 			</Button>
 			<Card>
 				<CardHeader>
-					<CardTitle>Flexible</CardTitle>
+					<CardTitle>灵活切换</CardTitle>
 				</CardHeader>
 				<CardContent>
 					<RadioGroup onValueChange={(value: LocalEnum) => setLocale(value)} defaultValue={locale}>
 						<div className="flex items-center space-x-2">
 							<RadioGroupItem value={LocalEnum.en_US} id="en_US" />
-							<label htmlFor="en_US">English</label>
+							<label htmlFor="en_US">英文</label>
 						</div>
 						<div className="flex items-center space-x-2">
 							<RadioGroupItem value={LocalEnum.zh_CN} id="zh_CN" />
-							<label htmlFor="zh_CN">Chinese</label>
+							<label htmlFor="zh_CN">中文</label>
 						</div>
 					</RadioGroup>
 

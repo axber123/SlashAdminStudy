@@ -107,9 +107,9 @@ export default function Page500() {
 	);
 	return (
 		<ErrorLayout
-			title="Internal Server Error!"
-			helmetTitle="500 Internal Server Error!"
-			desc="Sorry for the inconvenience."
+			title="服务器内部错误！"
+			helmetTitle="500 服务器内部错误！"
+			desc="抱歉，服务器出了点问题，请稍后再试。"
 			svg={svg}
 		/>
 	);

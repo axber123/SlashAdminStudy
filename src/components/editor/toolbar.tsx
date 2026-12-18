@@ -1,6 +1,6 @@
 import { StyledToolbar } from "./styles";
 
-const HEADINGS = ["Heading 1", "Heading 2", "Heading 3", "Heading 4", "Heading 5", "Heading 6"];
+const HEADINGS = ["标题 1", "标题 2", "标题 3", "标题 4", "标题 5", "标题 6"];
 
 export const formats = [
 	"align",
@@ -44,7 +44,7 @@ export default function Toolbar({ id, isSimple }: EditorToolbarProps) {
 								{heading}
 							</option>
 						))}
-						<option value="">Normal</option>
+						<option value="">正文</option>
 					</select>
 				</div>
 

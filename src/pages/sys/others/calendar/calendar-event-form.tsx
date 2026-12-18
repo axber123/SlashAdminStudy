@@ -34,7 +34,7 @@ type Props = {
 const COLORS = ["#00a76f", "#8e33ff", "#00b8d9", "#003768", "#22c55e", "#ffab00", "#ff5630", "#7a0916"];
 
 const formSchema = z.object({
-	title: z.string().min(1, "Title is required"),
+	title: z.string().min(1, "标题不能为空"),
 	description: z.string().optional(),
 	allDay: z.boolean(),
 	start: z.date(),
@@ -53,7 +53,7 @@ export default function CalendarEventForm({
 	onCreate,
 	onDelete,
 }: Props) {
-	const title = type === "add" ? "Add Event" : "Edit Event";
+	const title = type === "add" ? "新建事件" : "编辑事件";
 	const form = useForm<FormValues>({
 		resolver: zodResolver(formSchema),
 		defaultValues: {
@@ -105,7 +105,7 @@ export default function CalendarEventForm({
 							name="title"
 							render={({ field }) => (
 								<FormItem>
-									<FormLabel>Title</FormLabel>
+									<FormLabel>标题</FormLabel>
 									<FormControl>
 										<Input {...field} />
 									</FormControl>
@@ -117,7 +117,7 @@ export default function CalendarEventForm({
 							name="description"
 							render={({ field }) => (
 								<FormItem>
-									<FormLabel>Description</FormLabel>
+									<FormLabel>描述</FormLabel>
 									<FormControl>
 										<Textarea {...field} />
 									</FormControl>
@@ -129,7 +129,7 @@ export default function CalendarEventForm({
 							name="allDay"
 							render={({ field }) => (
 								<FormItem className="flex items-center justify-between">
-									<FormLabel>All Day</FormLabel>
+									<FormLabel>全天</FormLabel>
 									<FormControl>
 										<Switch checked={field.value} onCheckedChange={field.onChange} />
 									</FormControl>
@@ -141,7 +141,7 @@ export default function CalendarEventForm({
 							name="start"
 							render={({ field }) => (
 								<FormItem>
-									<FormLabel>Start</FormLabel>
+									<FormLabel>开始时间</FormLabel>
 									<FormControl>
 										<Input
 											type="datetime-local"
@@ -157,7 +157,7 @@ export default function CalendarEventForm({
 							name="end"
 							render={({ field }) => (
 								<FormItem>
-									<FormLabel>End</FormLabel>
+									<FormLabel>结束时间</FormLabel>
 									<FormControl>
 										<Input
 											type="datetime-local"
@@ -173,7 +173,7 @@ export default function CalendarEventForm({
 							name="color"
 							render={({ field }) => (
 								<FormItem>
-									<FormLabel>Color</FormLabel>
+									<FormLabel>颜色</FormLabel>
 									<FormControl>
 										<div className="flex gap-2">
 											<Input type="color" {...field} />
@@ -209,9 +209,9 @@ export default function CalendarEventForm({
 							)}
 							<div className="flex gap-2">
 								<Button variant="ghost" type="button" onClick={onCancel}>
-									Cancel
+									取消
 								</Button>
-								<Button type="submit">Save</Button>
+								<Button type="submit">保存</Button>
 							</div>
 						</DialogFooter>
 					</form>

@@ -4,8 +4,8 @@ import ScrollProgressView from "./views/scroll-progress";
 
 export default function ScrollPage() {
 	const TABS = [
-		{ value: "scrollbar", label: "Scrollbar", content: <ScrollbarView /> },
-		{ value: "scroll-progress", label: "Scroll Progress", content: <ScrollProgressView /> },
+		{ value: "scrollbar", label: "滚动条", content: <ScrollbarView /> },
+		{ value: "scroll-progress", label: "滚动进度", content: <ScrollProgressView /> },
 	];
 
 	return (

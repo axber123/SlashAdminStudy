@@ -3,7 +3,7 @@ import { Chart, useChart } from "@/components/chart";
 const series = [44, 55, 13, 43];
 export default function ChartDonut() {
 	const chartOptions = useChart({
-		labels: ["Apple", "Mango", "Orange", "Watermelon"],
+		labels: ["苹果", "芒果", "橙子", "西瓜"],
 		stroke: {
 			show: false,
 		},

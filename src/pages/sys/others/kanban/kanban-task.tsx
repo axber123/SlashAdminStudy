@@ -67,14 +67,14 @@ function KanbanTask({ id, task, isDragging }: Props) {
 					<SheetHeader>
 						<div className="flex items-center justify-between">
 							<div>
-								<Select defaultValue="To do">
+								<Select defaultValue="待办">
 									<SelectTrigger size="default">
 										<SelectValue />
 									</SelectTrigger>
 									<SelectContent>
-										<SelectItem value="To do">To do</SelectItem>
-										<SelectItem value="In progress">In progress</SelectItem>
-										<SelectItem value="Done">Done</SelectItem>
+										<SelectItem value="To do">待办</SelectItem>
+										<SelectItem value="In progress">进行中</SelectItem>
+										<SelectItem value="Done">已完成</SelectItem>
 									</SelectContent>
 								</Select>
 							</div>

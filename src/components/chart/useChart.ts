@@ -18,7 +18,7 @@ export function useChart(options: ApexOptions) {
 const baseCharOptions = (themeMode: ThemeMode, themeColorPresets: ThemeColorPresets): ApexOptions => {
 	const LABEL_TOTAL = {
 		show: true,
-		label: "Total",
+		label: "总计",
 		color: themeVars.colors.text.secondary,
 		fontSize: themeVars.typography.fontSize.sm,
 		lineHeight: themeVars.typography.lineHeight.tight,

@@ -26,7 +26,7 @@ export default function Editor({ id = "slash-quill", sample = false, ...other }:
 	return (
 		<StyledEditor>
 			<Toolbar id={id} isSimple={sample} />
-			<ReactQuill modules={modules} formats={formats} {...other} placeholder="Write something awesome..." />
+			<ReactQuill modules={modules} formats={formats} {...other} placeholder="写点什么吧..." />
 		</StyledEditor>
 	);
 }

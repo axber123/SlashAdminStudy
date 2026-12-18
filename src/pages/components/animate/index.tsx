@@ -6,9 +6,9 @@ import ScrollView from "./views/scroll";
 
 export default function AnimatePage() {
 	const TABS = [
-		{ value: "inview", label: "In View", content: <Inview /> },
-		{ value: "scroll", label: "Scroll", content: <ScrollView /> },
-		{ value: "background", label: "Background", content: <BackgroundView /> },
+		{ value: "inview", label: "视口内动画", content: <Inview /> },
+		{ value: "scroll", label: "滚动动画", content: <ScrollView /> },
+		{ value: "background", label: "背景动画", content: <BackgroundView /> },
 	];
 
 	return (

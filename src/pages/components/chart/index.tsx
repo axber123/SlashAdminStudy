@@ -23,75 +23,75 @@ export default function ChartPage() {
 			</Button>
 
 			<div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-				<Card title="Area">
+				<Card title="区域图">
 					<CardHeader>
-						<CardTitle>Area</CardTitle>
+						<CardTitle>区域图</CardTitle>
 					</CardHeader>
 					<ChartArea />
 				</Card>
-				<Card title="Line">
+				<Card title="折线图">
 					<CardHeader>
-						<CardTitle>Line</CardTitle>
+						<CardTitle>折线图</CardTitle>
 					</CardHeader>
 					<ChartLine />
 				</Card>
-				<Card title="Column Single">
+				<Card title="单柱状图">
 					<CardHeader>
-						<CardTitle>Column Single</CardTitle>
+						<CardTitle>单柱状图</CardTitle>
 					</CardHeader>
 					<ChartColumnSingle />
 				</Card>
-				<Card title="Column Multiple">
+				<Card title="多柱状图">
 					<CardHeader>
-						<CardTitle>Column Multiple</CardTitle>
+						<CardTitle>多柱状图</CardTitle>
 					</CardHeader>
 					<ChartColumnMultiple />
 				</Card>
-				<Card title="Column Stacked">
+				<Card title="堆叠柱状图">
 					<CardHeader>
-						<CardTitle>Column Stacked</CardTitle>
+						<CardTitle>堆叠柱状图</CardTitle>
 					</CardHeader>
 					<ChartColumnStacked />
 				</Card>
-				<Card title="Column Negative">
+				<Card title="负值柱状图">
 					<CardHeader>
-						<CardTitle>Column Negative</CardTitle>
+						<CardTitle>负值柱状图</CardTitle>
 					</CardHeader>
 					<ChartColumnNegative />
 				</Card>
-				<Card title="Bar">
+				<Card title="条形图">
 					<CardHeader>
-						<CardTitle>Bar</CardTitle>
+						<CardTitle>条形图</CardTitle>
 					</CardHeader>
 					<ChartBar />
 				</Card>
-				<Card title="Column Mixed">
+				<Card title="混合柱状图">
 					<CardHeader>
-						<CardTitle>Column Mixed</CardTitle>
+						<CardTitle>混合柱状图</CardTitle>
 					</CardHeader>
 					<ChartMixed />
 				</Card>
-				<Card title="Pie">
+				<Card title="饼图">
 					<CardHeader>
-						<CardTitle>Pie</CardTitle>
+						<CardTitle>饼图</CardTitle>
 					</CardHeader>
 					<ChartPie />
 				</Card>
-				<Card title="Donut">
+				<Card title="环形图">
 					<CardHeader>
-						<CardTitle>Donut</CardTitle>
+						<CardTitle>环形图</CardTitle>
 					</CardHeader>
 					<ChartDonut />
 				</Card>
-				<Card title="Radial Bar">
+				<Card title="径向条形图">
 					<CardHeader>
-						<CardTitle>Radial Bar</CardTitle>
+						<CardTitle>径向条形图</CardTitle>
 					</CardHeader>
 					<ChartRadial />
 				</Card>
-				<Card title="Radar">
+				<Card title="雷达图">
 					<CardHeader>
-						<CardTitle>Radar</CardTitle>
+						<CardTitle>雷达图</CardTitle>
 					</CardHeader>
 					<ChartRadar />
 				</Card>

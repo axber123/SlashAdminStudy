@@ -101,7 +101,7 @@ export default function KanbanColumn({
 							}}
 						>
 							<Icon icon="solar:pen-bold" />
-							<span className="ml-2">rename</span>
+							<span className="ml-2">重命名</span>
 						</DropdownMenuItem>
 						<DropdownMenuItem
 							onClick={(event) => {
@@ -110,7 +110,7 @@ export default function KanbanColumn({
 							}}
 						>
 							<Icon icon="solar:eraser-bold" />
-							<span className="ml-2">clear</span>
+							<span className="ml-2">清空</span>
 						</DropdownMenuItem>
 						<DropdownMenuItem
 							variant="destructive"
@@ -120,7 +120,7 @@ export default function KanbanColumn({
 							}}
 						>
 							<Icon icon="solar:trash-bin-trash-bold" />
-							<span className="ml-2">delete</span>
+							<span className="ml-2">删除</span>
 						</DropdownMenuItem>
 					</DropdownMenuContent>
 				</DropdownMenu>
@@ -136,7 +136,7 @@ export default function KanbanColumn({
 
 			<footer className="w-[248px]">
 				{addingTask ? (
-					<Input ref={addTaskInputRef} placeholder="Task Name" autoFocus />
+					<Input ref={addTaskInputRef} placeholder="任务名称" autoFocus />
 				) : (
 					<Button
 						onClick={(e) => {
@@ -146,7 +146,7 @@ export default function KanbanColumn({
 						className="flex! items-center justify-center text-xs! font-medium! w-full"
 					>
 						<Icon icon="carbon:add" size={20} />
-						<span>Add Task</span>
+						<span>添加任务</span>
 					</Button>
 				)}
 			</footer>

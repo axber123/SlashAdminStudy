@@ -19,7 +19,7 @@ export default function UserPage() {
 
 	const columns: ColumnsType<UserInfo> = [
 		{
-			title: "Name",
+			title: "用户",
 			dataIndex: "name",
 			width: 300,
 			render: (_, record) => {
@@ -35,21 +35,25 @@ export default function UserPage() {
 			},
 		},
 		{
-			title: "Role",
+			title: "角色",
 			dataIndex: "role",
 			align: "center",
 			width: 120,
 			render: (role: Role_Old) => <Badge variant="info">{role.name}</Badge>,
 		},
 		{
-			title: "Status",
+			title: "状态",
 			dataIndex: "status",
 			align: "center",
 			width: 120,
-			render: (status) => <Badge variant={status === BasicStatus.DISABLE ? "error" : "success"}>{status === BasicStatus.DISABLE ? "Disable" : "Enable"}</Badge>,
+			render: (status) => (
+				<Badge variant={status === BasicStatus.DISABLE ? "error" : "success"}>
+					{status === BasicStatus.DISABLE ? "禁用" : "启用"}
+				</Badge>
+			),
 		},
 		{
-			title: "Action",
+			title: "操作",
 			key: "operation",
 			align: "center",
 			width: 100,
@@ -79,12 +83,19 @@ export default function UserPage() {
 		<Card>
 			<CardHeader>
 				<div className="flex items-center justify-between">
-					<div>User List</div>
-					<Button onClick={() => {}}>New</Button>
+					<div>用户列表</div>
+					<Button onClick={() => {}}>新增</Button>
 				</div>
 			</CardHeader>
 			<CardContent>
-				<Table rowKey="id" size="small" scroll={{ x: "max-content" }} pagination={false} columns={columns} dataSource={USERS} />
+				<Table
+					rowKey="id"
+					size="small"
+					scroll={{ x: "max-content" }}
+					pagination={false}
+					columns={columns}
+					dataSource={USERS}
+				/>
 			</CardContent>
 		</Card>
 	);

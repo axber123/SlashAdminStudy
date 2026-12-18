@@ -35,7 +35,7 @@ const Component_Auth_2 = `
     </Text>
   }
 >
-  <Button variant="secondary">Detail</Button>
+  <Button variant="secondary">详情</Button>
 </AuthGuard>
 `;
 
@@ -49,14 +49,14 @@ const Component_Auth_3 = `
     </Text>
   }
 >
-  <Button variant="destructive">Add</Button>
+  <Button variant="destructive">新增</Button>
 </AuthGuard>
 `;
 
 const Function_Auth_1 = `
 const { check, checkAny, checkAll } = useAuthCheck();
 check("permission:delete") ? (
-  <Button variant="destructive">Delete</Button>
+  <Button variant="destructive">删除</Button>
 ) : (
   <Text variant="body1" color="error">
     没有<Text variant="code">permission:delete</Text>权限
@@ -67,7 +67,7 @@ check("permission:delete") ? (
 const Function_Auth_2 = `
 const { check, checkAny, checkAll } = useAuthCheck();
 checkAny(["permission:update", "permission:delete"]) ? (
-  <Button variant="secondary">Detail</Button>
+  <Button variant="secondary">详情</Button>
 ) : (
   <Text variant="body1" color="error">
 `;
@@ -75,7 +75,7 @@ checkAny(["permission:update", "permission:delete"]) ? (
 const Function_Auth_3 = `
 const { check, checkAny, checkAll } = useAuthCheck();
 checkAll(["permission:read", "permission:create"]) ? (
-  <Button variant="secondary">Add</Button>
+  <Button variant="secondary">新增</Button>
 ) : (
   <Text variant="body1" color="error">
 `;
@@ -151,7 +151,7 @@ export default function PermissionPage() {
 								lang: "tsx",
 							}}
 							title="单权限校验"
-							description="当用户拥有permission:delete权限时，显示Delete按钮，否则fallback"
+							description="当用户拥有permission:delete权限时，显示“删除”按钮，否则走 fallback"
 						>
 							<AuthGuard
 								check="permission:delete"
@@ -162,14 +162,14 @@ export default function PermissionPage() {
 									</Text>
 								}
 							>
-								<Button variant="destructive">Delete</Button>
+								<Button variant="destructive">删除</Button>
 							</AuthGuard>
 						</CodeBlock>
 
 						<CodeBlock
 							code={Component_Auth_2.trim()}
 							title="任意权限校验"
-							description="当用户拥有permission:update或permission:delete权限时，显示Detail按钮，否则fallback"
+							description="当用户拥有permission:update或permission:delete权限时，显示“详情”按钮，否则走 fallback"
 							options={{
 								lang: "tsx",
 							}}
@@ -183,7 +183,7 @@ export default function PermissionPage() {
 									</Text>
 								}
 							>
-								<Button variant="secondary">Detail</Button>
+								<Button variant="secondary">详情</Button>
 							</AuthGuard>
 						</CodeBlock>
 
@@ -193,7 +193,7 @@ export default function PermissionPage() {
 								lang: "tsx",
 							}}
 							title="多权限校验"
-							description="当用户拥有permission:read和permission:create权限时，显示Add按钮，否则fallback"
+							description="当用户拥有permission:read和permission:create权限时，显示“新增”按钮，否则走 fallback"
 						>
 							<AuthGuard
 								checkAll={["permission:read", "permission:create"]}
@@ -204,7 +204,7 @@ export default function PermissionPage() {
 									</Text>
 								}
 							>
-								<Button variant="secondary">Add</Button>
+								<Button variant="secondary">新增</Button>
 							</AuthGuard>
 						</CodeBlock>
 					</div>
@@ -223,10 +223,10 @@ export default function PermissionPage() {
 								lang: "tsx",
 							}}
 							title="单权限校验"
-							description="当用户拥有permission:delete权限时，显示Delete按钮，否则fallback"
+							description="当用户拥有permission:delete权限时，显示“删除”按钮，否则走 fallback"
 						>
 							{check("permission:delete") ? (
-								<Button variant="destructive">Delete</Button>
+								<Button variant="destructive">删除</Button>
 							) : (
 								<Text variant="body1" color="error">
 									没有<Text variant="code">permission:delete</Text>权限
@@ -237,13 +237,13 @@ export default function PermissionPage() {
 						<CodeBlock
 							code={Function_Auth_2.trim()}
 							title="任意权限校验"
-							description="当用户拥有permission:update或permission:delete权限时，显示Detail按钮，否则fallback"
+							description="当用户拥有permission:update或permission:delete权限时，显示“详情”按钮，否则走 fallback"
 							options={{
 								lang: "tsx",
 							}}
 						>
 							{checkAny(["permission:update", "permission:delete"]) ? (
-								<Button variant="secondary">Detail</Button>
+								<Button variant="secondary">详情</Button>
 							) : (
 								<Text variant="body1" color="error">
 									没有<Text variant="code">permission:update</Text>或<Text variant="code">permission:delete</Text>权限
@@ -257,10 +257,10 @@ export default function PermissionPage() {
 								lang: "tsx",
 							}}
 							title="多权限校验"
-							description="当用户拥有permission:read和permission:create权限时，显示Add按钮，否则fallback"
+							description="当用户拥有permission:read和permission:create权限时，显示“新增”按钮，否则走 fallback"
 						>
 							{checkAll(["permission:read", "permission:create"]) ? (
-								<Button variant="secondary">Add</Button>
+								<Button variant="secondary">新增</Button>
 							) : (
 								<Text variant="body1" color="error">
 									没有<Text variant="code">permission:read</Text>和<Text variant="code">permission:create</Text>权限

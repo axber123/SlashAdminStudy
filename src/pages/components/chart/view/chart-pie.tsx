@@ -3,7 +3,7 @@ import { Chart, useChart } from "@/components/chart";
 const series = [44, 55, 13, 43];
 export default function ChartPie() {
 	const chartOptions = useChart({
-		labels: ["America", "Asia", "Europe", "Africa"],
+		labels: ["美洲", "亚洲", "欧洲", "非洲"],
 		legend: {
 			horizontalAlign: "center",
 		},

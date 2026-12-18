@@ -38,7 +38,7 @@ export default function NoticeButton() {
 			<Sheet open={drawerOpen} onOpenChange={setDrawerOpen}>
 				<SheetContent side="right" className="sm:max-w-md p-0 [&>button]:hidden flex flex-col" style={style}>
 					<SheetHeader className="flex flex-row items-center justify-between p-4 h-16 shrink-0">
-						<SheetTitle>Notifications</SheetTitle>
+						<SheetTitle>通知</SheetTitle>
 						<Button
 							variant="ghost"
 							size="icon"
@@ -56,9 +56,9 @@ export default function NoticeButton() {
 					</div>
 					<SheetFooter className="flex flex-row h-16 w-full items-center justify-between p-4 shrink-0">
 						<Button variant="outline" className="flex-1 mr-2">
-							Archive all
+							全部归档
 						</Button>
-						<Button className="flex-1 ml-2">Mark all as read</Button>
+						<Button className="flex-1 ml-2">全部标记为已读</Button>
 					</SheetFooter>
 				</SheetContent>
 			</Sheet>
@@ -72,12 +72,12 @@ function NoticeTab() {
 			id: 1,
 			type: "mention",
 			user: "Joe Lincoln",
-			action: "mentioned you in",
-			target: "Latest Trends",
-			targetType: "topic",
-			time: "18 mins ago",
-			department: "Web Design 2024",
-			message: "@Cody For an expert opinion, check out what Mike has to say on this topic!",
+			action: "在以下话题中提到了你",
+			target: "最新趋势",
+			targetType: "话题",
+			time: "18 分钟前",
+			department: "网页设计 2024",
+			message: "@Cody 想听听专家意见，看看 Mike 对这个话题怎么说！",
 			hasReply: true,
 			hasAvatar: true,
 		},
@@ -85,22 +85,22 @@ function NoticeTab() {
 			id: 2,
 			type: "tags",
 			user: "Leslie Alexander",
-			action: "added new tags to",
-			target: "Web Redesign 2024",
-			time: "53 mins ago",
+			action: "新增了标签到",
+			target: "2024 网页改版",
+			time: "53 分钟前",
 			department: "ACME",
-			tags: ["Client-Request", "Figma", "Redesign"],
+			tags: ["客户需求", "Figma", "改版"],
 			hasAvatar: true,
 		},
 		{
 			id: 3,
 			type: "access",
 			user: "Guy Hawkins",
-			action: "requested access to",
+			action: "申请访问权限",
 			target: "AirSpace",
-			targetType: "project",
-			time: "14 hours ago",
-			department: "Dev Team",
+			targetType: "项目",
+			time: "14 小时前",
+			department: "研发团队",
 			hasActions: true,
 			hasAvatar: true,
 		},
@@ -108,8 +108,8 @@ function NoticeTab() {
 			id: 4,
 			type: "file",
 			user: "Jane Perez",
-			action: "invites you to review a file.",
-			time: "3 hours ago",
+			action: "邀请你审阅文件",
+			time: "3 小时前",
 			fileSize: "742kb",
 			fileName: "Launch_nov24.pptx",
 			fileType: "ppt",
@@ -120,19 +120,19 @@ function NoticeTab() {
 			id: 5,
 			type: "article",
 			user: "Raymond Pawell",
-			action: "posted a new article",
-			target: "2024 Roadmap",
-			time: "1 hour ago",
-			department: "Roadmap",
+			action: "发布了新文章",
+			target: "2024 路线图",
+			time: "1 小时前",
+			department: "路线图",
 			hasAvatar: true,
 		},
 		{
 			id: 6,
 			type: "project",
 			user: "Tyler Hero",
-			action: "wants to view your design project",
-			time: "3 day ago",
-			department: "Metronic Launcher mockups",
+			action: "想查看你的设计项目",
+			time: "3 天前",
+			department: "Metronic 启动器设计稿",
 			fileName: "Launcher-UIkit.fig",
 			fileType: "figma",
 			editedTime: "2 mins ago",
@@ -145,10 +145,10 @@ function NoticeTab() {
 			id: 1,
 			type: "user_request",
 			user: "Samuel Lee",
-			action: "requested to add user to",
+			action: "申请添加用户到",
 			target: "TechSynergy",
-			time: "22 hours ago",
-			department: "Dev Team",
+			time: "22 小时前",
+			department: "研发团队",
 			userEmail: "ronald.richards@gmail.com",
 			userName: "Ronald Richards",
 			hasActions: true,
@@ -157,16 +157,16 @@ function NoticeTab() {
 		{
 			id: 2,
 			type: "success",
-			message: "You have successfully verified your account",
-			time: "2 days ago",
+			message: "你的账号已成功验证",
+			time: "2 天前",
 			isSuccess: true,
 		},
 		{
 			id: 3,
 			type: "file",
 			user: "Ava Peterson",
-			action: "uploaded attachment",
-			time: "3 days ago",
+			action: "上传了附件",
+			time: "3 天前",
 			department: "ACME",
 			fileName: "Redesign-2024.xls",
 			fileSize: "2.6 MB",
@@ -177,14 +177,14 @@ function NoticeTab() {
 			id: 4,
 			type: "task",
 			user: "Ethan Parker",
-			action: "created a new tasks to",
+			action: "创建了新任务于",
 			target: "Site Sculpt",
-			targetType: "project",
-			time: "3 days ago",
-			department: "Web Designer",
-			taskTitle: "Location history is erased after Logging In",
-			dueDate: "15 May, 2024",
-			tags: ["Improvement", "Bug"],
+			targetType: "项目",
+			time: "3 天前",
+			department: "网页设计师",
+			taskTitle: "登录后位置历史被清除",
+			dueDate: "2024年5月15日",
+			tags: ["优化", "缺陷"],
 			assignees: 2,
 			hasAvatar: true,
 		},
@@ -192,9 +192,9 @@ function NoticeTab() {
 			id: 5,
 			type: "upgrade",
 			user: "Benjamin Harris",
-			action: "requested to upgrade plan",
-			time: "4 days ago",
-			department: "Marketing",
+			action: "申请升级套餐",
+			time: "4 天前",
+			department: "市场部",
 			hasActions: true,
 			hasAvatar: true,
 		},
@@ -202,11 +202,11 @@ function NoticeTab() {
 			id: 6,
 			type: "mention",
 			user: "Isaac Morgan",
-			action: "mentioned you in",
-			target: "Data Transmission",
-			targetType: "topic",
-			time: "6 days ago",
-			department: "Dev Team",
+			action: "在以下话题中提到了你",
+			target: "数据传输",
+			targetType: "话题",
+			time: "6 天前",
+			department: "研发团队",
 			hasAvatar: true,
 		},
 	];
@@ -216,12 +216,12 @@ function NoticeTab() {
 			id: 1,
 			type: "meeting",
 			user: "Nova Hawthorne",
-			action: "sent you an meeting invitation",
-			time: "2 days ago",
-			department: "Dev Team",
-			meetingTitle: "Preparation For Release",
-			meetingTime: "9:00 PM - 10:00 PM",
-			meetingDate: "Apr 12",
+			action: "向你发送了会议邀请",
+			time: "2 天前",
+			department: "研发团队",
+			meetingTitle: "发布前准备",
+			meetingTime: "21:00 - 22:00",
+			meetingDate: "4月12日",
 			attendees: 7,
 			hasActions: true,
 			hasAvatar: true,
@@ -230,20 +230,20 @@ function NoticeTab() {
 			id: 2,
 			type: "article",
 			user: "Adrian Vale",
-			action: "posted a new article",
-			target: "Marketing",
-			targetDate: "13 May",
-			time: "2 days ago",
-			department: "Marketing",
+			action: "发布了新文章",
+			target: "市场部",
+			targetDate: "5月13日",
+			time: "2 天前",
+			department: "市场部",
 			hasAvatar: true,
 		},
 		{
 			id: 3,
 			type: "upload",
 			user: "Skylar Frost",
-			action: "uploaded 2 attachments",
-			time: "3 days ago",
-			department: "Web Design",
+			action: "上传了 2 个附件",
+			time: "3 天前",
+			department: "网页设计",
 			files: [
 				{ name: "Landing-page.docx", size: "1.9 MB", type: "word" },
 				{ name: "New-icon.svg", size: "2.3 MB", type: "svg" },
@@ -254,11 +254,11 @@ function NoticeTab() {
 			id: 4,
 			type: "comment",
 			user: "Selene Silverleaf",
-			action: "commented on",
+			action: "评论了",
 			target: "SiteSculpt",
-			time: "4 days ago",
-			department: "Manager",
-			message: "@Cody This design is simply stunning! From layout to color, it's a work of art!",
+			time: "4 天前",
+			department: "管理者",
+			message: "@Cody 这个设计太惊艳了！从版式到配色都堪称艺术品！",
 			hasReply: true,
 			hasAvatar: true,
 		},
@@ -266,10 +266,10 @@ function NoticeTab() {
 			id: 5,
 			type: "invitation",
 			user: "Thalia Fox",
-			action: "has invited you to join",
-			target: "Design Research",
-			time: "4 days ago",
-			department: "Dev Team",
+			action: "邀请你加入",
+			target: "设计研究",
+			time: "4 天前",
+			department: "研发团队",
 			hasActions: true,
 			hasAvatar: true,
 		},
@@ -295,15 +295,15 @@ function NoticeTab() {
 
 		const getTagColor = (tag: string) => {
 			switch (tag) {
-				case "Client-Request":
+				case "客户需求":
 					return "bg-purple-100 text-purple-700";
 				case "Figma":
 					return "bg-orange-100 text-orange-700";
-				case "Redesign":
+				case "改版":
 					return "bg-gray-100 text-gray-700";
-				case "Improvement":
+				case "优化":
 					return "bg-green-100 text-green-700";
-				case "Bug":
+				case "缺陷":
 					return "bg-red-100 text-red-700";
 				default:
 					return "bg-gray-100 text-gray-700";
@@ -353,7 +353,7 @@ function NoticeTab() {
 									{notification.targetDate && (
 										<Text variant="subTitle2" color="secondary">
 											{" "}
-											to {notification.targetDate}
+											于 {notification.targetDate}
 										</Text>
 									)}
 								</Text>
@@ -394,7 +394,7 @@ function NoticeTab() {
 									</Text>
 								</div>
 								<Button variant="outline" size="sm">
-									Go to profile
+									查看个人资料
 								</Button>
 							</div>
 						</div>
@@ -439,7 +439,7 @@ function NoticeTab() {
 								<Text variant="subTitle2">{notification.fileName}</Text>
 								<Text variant="caption" color="secondary">
 									{notification.fileSize}
-									{notification.editedTime && ` • Edited ${notification.editedTime}`}
+									{notification.editedTime && ` • 编辑于 ${notification.editedTime}`}
 								</Text>
 							</div>
 							<Button variant="outline" size="sm">
@@ -477,7 +477,7 @@ function NoticeTab() {
 									<div className="mt-2">
 										<Text variant="subTitle2">{artwork.title}</Text>
 										<Text variant="caption" color="secondary">
-											Token ID: {artwork.id}
+											代币 ID：{artwork.id}
 										</Text>
 									</div>
 								</div>
@@ -503,7 +503,7 @@ function NoticeTab() {
 								<div className="flex-1">
 									<Text variant="subTitle2">{notification.taskTitle}</Text>
 									<Text variant="caption" color="secondary">
-										Due Date: {notification.dueDate}
+										截止日期：{notification.dueDate}
 									</Text>
 									<div className="flex items-center space-x-2 mt-2">
 										{notification.tags?.map((tag: string) => (
@@ -530,33 +530,33 @@ function NoticeTab() {
 						<div className="mt-3 flex space-x-2">
 							<Button size="sm">
 								{notification.type === "access"
-									? "Accept"
+									? "接受"
 									: notification.type === "user_request"
-										? "Accept"
+										? "接受"
 										: notification.type === "meeting"
-											? "Accept"
+											? "接受"
 											: notification.type === "upgrade"
-												? "Accept"
+												? "接受"
 												: notification.type === "invitation"
-													? "Accept"
+													? "接受"
 													: notification.type === "edit_request"
-														? "Accept"
-														: "Accept"}
+														? "接受"
+														: "接受"}
 							</Button>
 							<Button variant="outline" size="sm">
 								{notification.type === "access"
-									? "Decline"
+									? "拒绝"
 									: notification.type === "user_request"
-										? "Decline"
+										? "拒绝"
 										: notification.type === "meeting"
-											? "Decline"
+											? "拒绝"
 											: notification.type === "upgrade"
-												? "Decline"
+												? "拒绝"
 												: notification.type === "invitation"
-													? "Decline"
+													? "拒绝"
 													: notification.type === "edit_request"
-														? "Decline"
-														: "Decline"}
+														? "拒绝"
+														: "拒绝"}
 							</Button>
 						</div>
 					)}
@@ -565,7 +565,7 @@ function NoticeTab() {
 					{notification.hasReply && (
 						<div className="mt-3">
 							<div className="flex items-center space-x-2">
-								<Input placeholder="Reply " />
+								<Input placeholder="回复…" />
 								<Button variant="ghost" size="sm">
 									<Icon icon="solar:gallery-linear" size={16} />
 								</Button>
@@ -578,10 +578,10 @@ function NoticeTab() {
 						<div className="mt-3 flex items-center space-x-2">
 							<div className="flex items-center space-x-2 text-sm text-gray-600">
 								<Icon icon="solar:check-circle-bold" size={16} className="text-green-600" />
-								<span>Connected</span>
+								<span>已连接</span>
 							</div>
 							<Button variant="outline" size="sm">
-								Go to profile
+								查看个人资料
 							</Button>
 						</div>
 					)}
@@ -594,15 +594,15 @@ function NoticeTab() {
 		<Tabs defaultValue="all" className="w-full h-full flex flex-col">
 			<TabsList className="gap-2 w-full flex justify-between items-center shrink-0">
 				<TabsTrigger value="all" className="flex items-center gap-1">
-					<span>All</span>
+					<span>全部</span>
 					<Badge variant="default">{allNotifications.length}</Badge>
 				</TabsTrigger>
 				<TabsTrigger value="inbox" className="flex items-center gap-1">
-					<span>Inbox</span>
+					<span>收件箱</span>
 					<Badge variant="info">{inboxNotifications.length}</Badge>
 				</TabsTrigger>
 				<TabsTrigger value="team" className="flex items-center gap-1">
-					<span>Team</span>
+					<span>团队</span>
 					<Badge variant="success">{teamNotifications.length}</Badge>
 				</TabsTrigger>
 			</TabsList>

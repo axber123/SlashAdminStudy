@@ -24,24 +24,24 @@ export default function TaskDetail({ task }: Props) {
 					<Title as="h4">{title}</Title>
 				</div>
 				<div className="item">
-					<div className="label">Reporter</div>
+					<div className="label">报告人</div>
 					<Avatar>
-						<AvatarImage src={reporter} alt="@shadcn" />
+						<AvatarImage src={reporter} alt="头像" />
 					</Avatar>
 				</div>
 				<div className="item">
-					<div className="label">Assignee</div>
+					<div className="label">负责人</div>
 
 					<div className="flex gap-2">
 						{assignee.map((item) => (
 							<Avatar key={item}>
-								<AvatarImage src={item} alt="@shadcn" />
+								<AvatarImage src={item} alt="头像" />
 							</Avatar>
 						))}
 					</div>
 				</div>
 				<div className="item">
-					<div className="label">Tag</div>
+					<div className="label">标签</div>
 					<div className="flex gap-2 flex-wrap">
 						{tags.map((tag) => (
 							<Badge key={tag} variant="info">
@@ -52,10 +52,10 @@ export default function TaskDetail({ task }: Props) {
 				</div>
 
 				<div className="item">
-					<div className="label">Due Date</div>
+					<div className="label">截止日期</div>
 					<Popover>
 						<PopoverTrigger asChild>
-							<Button variant={"outline"}>{date ? dayjs(date).format("DD/MM/YYYY") : <span>Pick a date</span>}</Button>
+							<Button variant={"outline"}>{date ? dayjs(date).format("DD/MM/YYYY") : <span>选择日期</span>}</Button>
 						</PopoverTrigger>
 						<PopoverContent className="w-auto p-0">
 							<Calendar mode="single" selected={date} initialFocus />
@@ -64,7 +64,7 @@ export default function TaskDetail({ task }: Props) {
 				</div>
 
 				<div className="item">
-					<div className="label">Priority</div>
+					<div className="label">优先级</div>
 					<ToggleGroup type="single" defaultValue={priority}>
 						<ToggleGroupItem value={TaskPriority.HIGH}>
 							<Icon icon="local:ic-rise" size={20} color={themeVars.colors.palette.warning.default} />
@@ -89,12 +89,12 @@ export default function TaskDetail({ task }: Props) {
 				</div>
 
 				<div className="item">
-					<div className="label">Description</div>
+					<div className="label">描述</div>
 					<Textarea defaultValue={description} />
 				</div>
 
 				<div className="item">
-					<div className="label">Attachments</div>
+					<div className="label">附件</div>
 					<div className="flex gap-2 flex-wrap">
 						{attachments?.map((item) => (
 							<img key={item} src={item} width={62} height={62} className="rounded-lg" alt="" />
@@ -112,7 +112,7 @@ export default function TaskDetail({ task }: Props) {
 				{comments?.map(({ avatar, username, content, time }) => (
 					<div key={username} className="flex gap-4">
 						<Avatar>
-							<AvatarImage src={avatar} alt="@shadcn" />
+							<AvatarImage src={avatar} alt="头像" />
 						</Avatar>
 						<div className="flex grow flex-col flex-wrap gap-1 text-gray">
 							<div className="flex justify-between">

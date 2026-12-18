@@ -45,7 +45,7 @@ function renderErrorMessage(error: any) {
 
 		return (
 			<>
-				<Title as="h2">Unexpected Application Error!</Title>
+				<Title as="h2">应用出现异常！</Title>
 				<p style={messageStyles()}>
 					{error.name}: {error.message}
 				</p>
@@ -59,7 +59,7 @@ function renderErrorMessage(error: any) {
 		);
 	}
 
-	return <Title as="h2">Unknown Error</Title>;
+	return <Title as="h2">未知错误</Title>;
 }
 
 const rootStyles = (): CSSProperties => {

@@ -28,11 +28,10 @@ export default function BannerCard() {
 					<div className="col-span-2 md:col-span-1">
 						<div className="flex flex-col gap-4">
 							<Title as="h2" className="text-white">
-								Explore Redesigned {GLOBAL_CONFIG.appName}
+								探索全新升级的 {GLOBAL_CONFIG.appName}
 							</Title>
 							<Text className="text-white">
-								The rand new User Interface with power of Shadcn/ui Components. Explore the Endless possibilities with{" "}
-								{GLOBAL_CONFIG.appName}.
+								基于 Shadcn/ui 组件打造的全新用户界面，与 {GLOBAL_CONFIG.appName} 一起探索无限可能。
 							</Text>
 
 							<Button
@@ -41,14 +40,17 @@ export default function BannerCard() {
 								onClick={() => window.open("https://discord.gg/fXemAXVNDa")}
 							>
 								<Icon icon="carbon:logo-discord" size={24} />
-								<span className="ml-2 font-black">Join Discord</span>
+								<span className="ml-2 font-black">加入 Discord</span>
+							</Button>
+							<Button variant="outline" className="w-fit bg-white text-black">
+								111
 							</Button>
 						</div>
 					</div>
 
 					<div className="col-span-2 md:col-span-1">
 						<div className="w-full h-full flex items-center justify-end">
-							<img src={Character} className="w-56 h-56" alt="character" />
+							<img src={Character} className="w-56 h-56" alt="角色插画" />
 						</div>
 					</div>
 				</div>

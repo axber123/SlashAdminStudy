@@ -19,9 +19,9 @@ export default function ScrollProgressView() {
 					https://www.framer.com/motion/
 				</a>
 			</Button>
-			<Card title="ScrollProgress">
+			<Card title="滚动进度条">
 				<CardHeader>
-					<CardTitle>ScrollProgress</CardTitle>
+					<CardTitle>滚动进度条</CardTitle>
 				</CardHeader>
 				<CardContent>
 					<ScrollProgress scrollYProgress={containerProgress.scrollYProgress} />

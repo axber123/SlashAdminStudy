@@ -58,9 +58,9 @@ export default function Page404() {
 	);
 	return (
 		<ErrorLayout
-			title="Oops! Page not found!"
-			helmetTitle="404 Page Not Found!"
-			desc="The page you’re looking for doesn’t exist or has been moved."
+			title="页面不存在！"
+			helmetTitle="404 页面不存在！"
+			desc="你访问的页面不存在，或已被移动到其他位置。"
 			svg={svg}
 		/>
 	);

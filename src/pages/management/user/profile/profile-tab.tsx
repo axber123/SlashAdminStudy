@@ -13,32 +13,32 @@ export default function ProfileTab() {
 	const AboutItems = [
 		{
 			icon: <Icon icon="fa-solid:user" size={18} />,
-			label: "Full Name",
+			label: "姓名",
 			val: username,
 		},
 		{
 			icon: <Icon icon="eos-icons:role-binding" size={18} />,
-			label: "Role",
-			val: "Developer",
+			label: "角色",
+			val: "开发者",
 		},
 		{
 			icon: <Icon icon="tabler:location-filled" size={18} />,
-			label: "Country",
-			val: "USA",
+			label: "国家",
+			val: "美国",
 		},
 		{
 			icon: <Icon icon="ion:language" size={18} />,
-			label: "Language",
-			val: "English",
+			label: "语言",
+			val: "英语",
 		},
 		{
 			icon: <Icon icon="ph:phone-fill" size={18} />,
-			label: "Contact",
+			label: "联系方式",
 			val: "(123)456-7890",
 		},
 		{
 			icon: <Icon icon="ic:baseline-email" size={18} />,
-			label: "Email",
+			label: "邮箱",
 			val: username,
 		},
 	];
@@ -47,35 +47,35 @@ export default function ProfileTab() {
 		{
 			avatar: faker.image.avatarGitHub(),
 			name: faker.person.fullName(),
-			connections: `${faker.number.int(100)} Connections`,
+			connections: `${faker.number.int(100)} 位联系人`,
 			connected: faker.datatype.boolean(),
 		},
 
 		{
 			avatar: faker.image.avatarGitHub(),
 			name: faker.person.fullName(),
-			connections: `${faker.number.int(100)} Connections`,
+			connections: `${faker.number.int(100)} 位联系人`,
 			connected: faker.datatype.boolean(),
 		},
 
 		{
 			avatar: faker.image.avatarGitHub(),
 			name: faker.person.fullName(),
-			connections: `${faker.number.int(100)} Connections`,
+			connections: `${faker.number.int(100)} 位联系人`,
 			connected: faker.datatype.boolean(),
 		},
 
 		{
 			avatar: faker.image.avatarGitHub(),
 			name: faker.person.fullName(),
-			connections: `${faker.number.int(100)} Connections`,
+			connections: `${faker.number.int(100)} 位联系人`,
 			connected: faker.datatype.boolean(),
 		},
 
 		{
 			avatar: faker.image.avatarGitHub(),
 			name: faker.person.fullName(),
-			connections: `${faker.number.int(100)} Connections`,
+			connections: `${faker.number.int(100)} 位联系人`,
 			connected: faker.datatype.boolean(),
 		},
 	];
@@ -83,34 +83,34 @@ export default function ProfileTab() {
 	const TeamItems = [
 		{
 			avatar: <Icon icon="devicon:react" size={36} />,
-			name: "React Developers",
-			members: `${faker.number.int(100)} Members`,
-			tag: <Badge variant="warning">Developer</Badge>,
+			name: "React 开发者",
+			members: `${faker.number.int(100)} 名成员`,
+			tag: <Badge variant="warning">开发者</Badge>,
 		},
 		{
 			avatar: <Icon icon="devicon:figma" size={36} />,
-			name: "UI Designer",
-			members: `${faker.number.int()} Members`,
-			tag: <Badge variant="info">Designer</Badge>,
+			name: "UI 设计师",
+			members: `${faker.number.int()} 名成员`,
+			tag: <Badge variant="info">设计师</Badge>,
 		},
 		{
 			avatar: <Icon icon="logos:jest" size={36} />,
-			name: "Test Team",
-			members: `${faker.number.int(100)} Members`,
-			tag: <Badge variant="success">Test</Badge>,
+			name: "测试团队",
+			members: `${faker.number.int(100)} 名成员`,
+			tag: <Badge variant="success">测试</Badge>,
 		},
 		{
 			avatar: <Icon icon="logos:nestjs" size={36} />,
-			name: "Nest.js Developers",
-			members: `${faker.number.int(100)} Members`,
-			tag: <Badge variant="warning">Developer</Badge>,
+			name: "Nest.js 开发者",
+			members: `${faker.number.int(100)} 名成员`,
+			tag: <Badge variant="warning">开发者</Badge>,
 		},
 
 		{
 			avatar: <Icon icon="logos:twitter" size={36} />,
-			name: "Digital Marketing",
-			members: `${faker.number.int(100)} Members`,
-			tag: <Badge variant="info">Marketing</Badge>,
+			name: "数字营销",
+			members: `${faker.number.int(100)} 名成员`,
+			tag: <Badge variant="info">市场</Badge>,
 		},
 	];
 
@@ -119,7 +119,7 @@ export default function ProfileTab() {
 			<div className="grid grid-cols-1 gap-4 md:grid-cols-3">
 				<Card className="col-span-1">
 					<CardHeader>
-						<CardTitle>About</CardTitle>
+						<CardTitle>关于</CardTitle>
 						<CardDescription>{faker.lorem.paragraph()}</CardDescription>
 					</CardHeader>
 					<CardContent>
@@ -137,7 +137,7 @@ export default function ProfileTab() {
 
 				<Card className="col-span-1 md:col-span-2">
 					<CardHeader>
-						<CardTitle>Activity Timeline</CardTitle>
+						<CardTitle>动态时间线</CardTitle>
 					</CardHeader>
 					<CardContent>
 						<Timeline
@@ -148,11 +148,11 @@ export default function ProfileTab() {
 									children: (
 										<div className="flex flex-col">
 											<div className="flex items-center justify-between">
-												<Text>8 Invoices have been paid</Text>
-												<div className="opacity-50">Wednesday</div>
+												<Text>8 张发票已付款</Text>
+												<div className="opacity-50">星期三</div>
 											</div>
 											<Text variant="caption" color="secondary">
-												Invoices have been paid to the company.
+												发票款项已支付至公司。
 											</Text>
 
 											<div className="mt-2 flex items-center gap-2">
@@ -167,15 +167,15 @@ export default function ProfileTab() {
 									children: (
 										<div className="flex flex-col">
 											<div className="flex items-center justify-between">
-												<Text>Create a new project for client 😎</Text>
-												<div className="opacity-50">April, 18</div>
+												<Text>为客户创建了一个新项目 😎</Text>
+												<div className="opacity-50">4月18日</div>
 											</div>
 											<Text variant="caption" color="secondary">
-												Invoices have been paid to the company.
+												发票款项已支付至公司。
 											</Text>
 											<div className="mt-2 flex items-center gap-2">
 												<img alt="" src={faker.image.avatarGitHub()} className="h-8 w-8 rounded-full" />
-												<span className="font-medium opacity-60">{faker.person.fullName()} (client)</span>
+												<span className="font-medium opacity-60">{faker.person.fullName()}（客户）</span>
 											</div>
 										</div>
 									),
@@ -185,11 +185,11 @@ export default function ProfileTab() {
 									children: (
 										<div className="flex flex-col">
 											<div className="flex items-center justify-between">
-												<Text>Order #37745 from September</Text>
-												<div className="opacity-50">January, 10</div>
+												<Text>9 月的订单 #37745</Text>
+												<div className="opacity-50">1月10日</div>
 											</div>
 											<Text variant="caption" color="secondary">
-												Invoices have been paid to the company.
+												发票款项已支付至公司。
 											</Text>
 										</div>
 									),
@@ -199,8 +199,8 @@ export default function ProfileTab() {
 									children: (
 										<div className="flex flex-col">
 											<div className="flex items-center justify-between">
-												<Text>Public Meeting</Text>
-												<div className="opacity-50">September, 30</div>
+												<Text>公开会议</Text>
+												<div className="opacity-50">9月30日</div>
 											</div>
 										</div>
 									),
@@ -215,7 +215,7 @@ export default function ProfileTab() {
 					<Card>
 						<CardHeader>
 							<CardTitle className="w-full flex items-center justify-between">
-								<span>Connections</span>
+								<span>联系人</span>
 								<Button variant="ghost" size="icon">
 									<Icon icon="fontisto:more-v-a" />
 								</Button>
@@ -253,7 +253,7 @@ export default function ProfileTab() {
 					<Card>
 						<CardHeader>
 							<div className="flex items-center justify-between">
-								<CardTitle>Teams</CardTitle>
+								<CardTitle>团队</CardTitle>
 								<Button variant="ghost" size="icon">
 									<Icon icon="fontisto:more-v-a" />
 								</Button>

@@ -65,12 +65,5 @@ export default function Page403() {
 			</defs>
 		</svg>
 	);
-	return (
-		<ErrorLayout
-			title="Access Denied"
-			helmetTitle="403 Access Denied!"
-			desc="You do not have permission to access this resource."
-			svg={svg}
-		/>
-	);
+	return <ErrorLayout title="拒绝访问" helmetTitle="403 拒绝访问！" desc="你没有访问该资源的权限。" svg={svg} />;
 }

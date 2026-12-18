@@ -22,21 +22,21 @@ export default function ClipboardPage() {
 					<Icon icon="eva:copy-fill" size={20} />
 				</Button>
 			</TooltipTrigger>
-			<TooltipContent>Copy</TooltipContent>
+			<TooltipContent>复制</TooltipContent>
 		</Tooltip>
 	);
 	return (
 		<Card>
 			<CardContent className="grid grid-cols-1 gap-4 lg:grid-cols-2">
 				<div>
-					<h5 className="mb-2 font-medium">ON CHANGE</h5>
+					<h5 className="mb-2 font-medium">修改内容时复制</h5>
 					<div className="flex items-center gap-2">
 						<Input value={value} onChange={handleChange} />
 						{CopyButton}
 					</div>
 				</div>
 				<div>
-					<h5 className="mb-2 font-medium">ON DOUBLE CLICK</h5>
+					<h5 className="mb-2 font-medium">双击文本复制</h5>
 					<div onDoubleClick={() => copyFn(textOnClick)}>{textOnClick}</div>
 				</div>
 			</CardContent>

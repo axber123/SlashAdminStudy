@@ -282,7 +282,7 @@ export default function Kanban() {
 
 				<div className="ml-[1.6rem] mt-[0.25rem] min-w-[280px]">
 					{addingColumn ? (
-						<Input ref={inputRef} placeholder="Column Name" autoFocus />
+						<Input ref={inputRef} placeholder="列名称" autoFocus />
 					) : (
 						<Button
 							variant="outline"
@@ -293,7 +293,7 @@ export default function Kanban() {
 							className="inline-flex! w-full! items-center justify-center text-xs! font-semibold!"
 						>
 							<Icon icon="carbon:add" size={20} />
-							<div>Add Column</div>
+							<div>添加列</div>
 						</Button>
 					)}
 				</div>

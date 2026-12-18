@@ -22,7 +22,7 @@ export default function SecurityTab() {
 
 	const handleSubmit = () => {
 		// Handle form submission here
-		toast.success("Update success!");
+		toast.success("更新成功！");
 	};
 
 	return (
@@ -33,10 +33,10 @@ export default function SecurityTab() {
 						<FormField
 							control={form.control}
 							name="oldPassword"
-							rules={{ required: "Old password is required" }}
+							rules={{ required: "请输入原密码" }}
 							render={({ field }) => (
 								<FormItem>
-									<FormLabel>Old Password</FormLabel>
+									<FormLabel>原密码</FormLabel>
 									<FormControl>
 										<Input type="password" {...field} />
 									</FormControl>
@@ -48,10 +48,10 @@ export default function SecurityTab() {
 						<FormField
 							control={form.control}
 							name="newPassword"
-							rules={{ required: "New password is required" }}
+							rules={{ required: "请输入新密码" }}
 							render={({ field }) => (
 								<FormItem>
-									<FormLabel>New Password</FormLabel>
+									<FormLabel>新密码</FormLabel>
 									<FormControl>
 										<Input type="password" {...field} />
 									</FormControl>
@@ -64,12 +64,12 @@ export default function SecurityTab() {
 							control={form.control}
 							name="confirmPassword"
 							rules={{
-								required: "Please confirm your new password",
-								validate: (value) => value === form.getValues("newPassword") || "Passwords do not match",
+								required: "请再次输入新密码",
+								validate: (value) => value === form.getValues("newPassword") || "两次输入的密码不一致",
 							}}
 							render={({ field }) => (
 								<FormItem>
-									<FormLabel>Confirm New Password</FormLabel>
+									<FormLabel>确认新密码</FormLabel>
 									<FormControl>
 										<Input type="password" {...field} />
 									</FormControl>
@@ -79,7 +79,7 @@ export default function SecurityTab() {
 						/>
 
 						<div className="flex w-full justify-end">
-							<Button type="submit">Save Changes</Button>
+							<Button type="submit">保存修改</Button>
 						</div>
 					</form>
 				</Form>

@@ -36,7 +36,7 @@ export default function GeneralTab() {
 	});
 
 	const handleClick = () => {
-		toast.success("Update success!");
+		toast.success("更新成功！");
 	};
 
 	return (
@@ -46,12 +46,12 @@ export default function GeneralTab() {
 					<UploadAvatar defaultAvatar={avatar} />
 
 					<div className="flex items-center py-6 gap-2 w-40">
-						<Text variant="body1">Public Profile</Text>
+						<Text variant="body1">公开资料</Text>
 						<Switch />
 					</div>
 
 					<Button variant="destructive" className="w-40">
-						Delete User
+						删除用户
 					</Button>
 				</Card>
 			</div>
@@ -65,7 +65,7 @@ export default function GeneralTab() {
 									name="name"
 									render={({ field }) => (
 										<FormItem>
-											<FormLabel>Username</FormLabel>
+											<FormLabel>用户名</FormLabel>
 											<FormControl>
 												<Input {...field} />
 											</FormControl>
@@ -77,7 +77,7 @@ export default function GeneralTab() {
 									name="email"
 									render={({ field }) => (
 										<FormItem>
-											<FormLabel>Email</FormLabel>
+											<FormLabel>邮箱</FormLabel>
 											<FormControl>
 												<Input {...field} />
 											</FormControl>
@@ -89,7 +89,7 @@ export default function GeneralTab() {
 									name="phone"
 									render={({ field }) => (
 										<FormItem>
-											<FormLabel>Phone</FormLabel>
+											<FormLabel>手机号</FormLabel>
 											<FormControl>
 												<Input {...field} />
 											</FormControl>
@@ -101,7 +101,7 @@ export default function GeneralTab() {
 									name="address"
 									render={({ field }) => (
 										<FormItem>
-											<FormLabel>Address</FormLabel>
+											<FormLabel>地址</FormLabel>
 											<FormControl>
 												<Input {...field} />
 											</FormControl>
@@ -113,7 +113,7 @@ export default function GeneralTab() {
 									name="city"
 									render={({ field }) => (
 										<FormItem>
-											<FormLabel>City</FormLabel>
+											<FormLabel>城市</FormLabel>
 											<FormControl>
 												<Input {...field} />
 											</FormControl>
@@ -125,7 +125,7 @@ export default function GeneralTab() {
 									name="code"
 									render={({ field }) => (
 										<FormItem>
-											<FormLabel>Code</FormLabel>
+											<FormLabel>邮政编码</FormLabel>
 											<FormControl>
 												<Input {...field} />
 											</FormControl>
@@ -139,7 +139,7 @@ export default function GeneralTab() {
 									name="about"
 									render={({ field }) => (
 										<FormItem>
-											<FormLabel>About</FormLabel>
+											<FormLabel>个人简介</FormLabel>
 											<FormControl>
 												<Textarea {...field} />
 											</FormControl>
@@ -150,7 +150,7 @@ export default function GeneralTab() {
 						</Form>
 					</CardContent>
 					<CardFooter className="flex justify-end">
-						<Button onClick={handleClick}>Save Changes</Button>
+						<Button onClick={handleClick}>保存修改</Button>
 					</CardFooter>
 				</Card>
 			</div>

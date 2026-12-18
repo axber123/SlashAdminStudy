@@ -6,14 +6,14 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/ui/
 export default function IconPage() {
 	return (
 		<>
-			<Card title="Iconify Icons" className="mb-4">
+			<Card title="Iconify 图标" className="mb-4">
 				<CardHeader>
-					<CardTitle>Iconify Icons</CardTitle>
+					<CardTitle>Iconify 图标</CardTitle>
 					<CardDescription>
-						<span className="mr-1">Simply beautiful open source icons. For more info</span>
+						<span className="mr-1">简洁美观的开源图标库，了解更多信息请</span>
 						<Button variant="link" asChild>
 							<a href="https://iconify.design/" target="_blank" rel="noreferrer">
-								click here
+								点击这里
 							</a>
 						</Button>
 					</CardDescription>
@@ -54,18 +54,18 @@ export default function IconPage() {
 				</CardContent>
 			</Card>
 
-			<Card title="Local Icons">
+			<Card title="本地图标">
 				<CardHeader>
-					<CardTitle>Local Icons</CardTitle>
+					<CardTitle>本地图标</CardTitle>
 					<CardDescription>
-						<span className="mr-1">For more info</span>
+						<span className="mr-1">了解更多信息请</span>
 						<Button variant="link" asChild>
 							<a
 								href="https://iconify.design/docs/icon-components/react/add-icon.html"
 								target="_blank"
 								rel="noreferrer"
 							>
-								click here
+								点击这里
 							</a>
 						</Button>
 					</CardDescription>
